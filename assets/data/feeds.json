@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T23:43:16+00:00",
+  "fetchedAt": "2026-11-29T07:35:28+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -122,6 +122,16 @@
     }
   ],
   "items": [
+    {
+      "title": "How making documentaries is changing the lives of Nigeria’s teenage brides",
+      "url": "https://www.theguardian.com/global-development/2026/nov/29/nigeria-kaduna-zaria-paged-girls-education-child-brides-film",
+      "date": "2026-11-29T06:00:04+00:00",
+      "author": "Eromo Egbejule in Zaria",
+      "summary": "In northern Kaduna state, where many girls are taken out of school to be married, making films is offering students – and their families – a brighter future Last year, Ruqqaya Muhammad was gripped by a sense of purpose that had been lost…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
     {
       "title": "Before the UN selects Lana Nusseibeh as secretary general, it should hear from Sudanese survivors | Niemat Ahmadi",
       "url": "https://www.theguardian.com/global-development/2026/nov/28/un-lana-nusseibeh-united-nations-secretary-general-security-council-sudan-darfur-genocide-uae",
@@ -1689,16 +1699,6 @@
       "author": "Masa Awartani",
       "summary": "Programmes billed as empowerment for Palestinian youth don’t prepare us to challenge the reality of Israeli occupation and violence that we face.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Mentors, colleagues and friends: tributes paid to the ‘Eritrea 16’ who disappeared 25 years ago",
-      "url": "https://www.theguardian.com/global-development/2026/nov/19/eritrea-16-journalists-jailed-press-freedom-award-cpj-censorship-warning",
-      "date": "2026-11-19T10:00:24+00:00",
-      "author": "Peter Muiruri",
-      "summary": "Families of journalists who vanished into state prisons on ‘Black Tuesday’ in 2001 do not know whether they are even still alive When Fisseha Yirgalem stepped on to the podium and began reading from a letter written to a man who may never…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
     },
