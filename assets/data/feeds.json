@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T17:55:20+00:00",
+  "fetchedAt": "2026-11-30T00:22:49+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -141,6 +141,26 @@
       "source": "Atlantic Council",
       "kind": "world",
       "category": "geopolitics"
+    },
+    {
+      "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+      "date": "2026-11-29T12:00:00+00:00",
+      "author": "",
+      "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+      "date": "2026-11-29T12:00:00+00:00",
+      "author": "",
+      "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
     },
     {
       "title": "How making documentaries is changing the lives of Nigeria’s teenage brides",
@@ -1068,26 +1088,6 @@
       "date": "2026-11-25T12:00:00+00:00",
       "author": "",
       "summary": "UN human rights chief Volker Türk on Wednesday warned of a widening risk of further atrocity crimes by Israel against Palestinians, saying violence in the occupied West Bank in recent months has heightened existential fears.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Governments and experts gather in Nairobi to tackle the global housing crisis",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168873",
-      "date": "2026-11-25T12:00:00+00:00",
-      "author": "",
-      "summary": "A home is a place where people can feel safe. Yet billions worldwide do not have a proper place to live. As the global housing crisis deepens, government representatives and housing experts are gathering at the United Nations in Nairobi…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Gaza’s widows raise their families alone: ‘We do our duties twice over, but where are our rights?’",
-      "url": "https://news.un.org/feed/view/en/story/2026/11/1168875",
-      "date": "2026-11-25T12:00:00+00:00",
-      "author": "",
-      "summary": "For women in Gaza who lost their husbands in the war, providing for a family no longer means just putting food on the table. Now it also means finding shelter, hauling water and keeping children in school – all from a tent.",
       "source": "UN News",
       "kind": "world",
       "category": "development"
