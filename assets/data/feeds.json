@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T22:33:26+00:00",
+  "fetchedAt": "2026-12-05T07:55:31+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,12 +123,82 @@
   ],
   "items": [
     {
+      "title": "French-Irish interconnector reaches milestone as converter station goes online",
+      "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
+      "date": "2026-12-05T07:30:00+00:00",
+      "author": "Blathnaid O'Dea",
+      "summary": "The 700 MW Celtic Interconnector project is targeting full commercial operations in Q4 2028 when it will provide enough power for 450,000 homes.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Emerging solar markets are being built from the rooftop down",
+      "url": "https://www.pv-magazine.com/2026/12/05/emerging-solar-markets-are-being-built-from-the-rooftop-down/",
+      "date": "2026-12-05T07:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "In its latest column for pv magazine , Becquerel Institute examines the growth of emerging solar markets across Asia, Africa, the Middle East and small island states, highlighting gaps in official deployment statistics. It argues that grid…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "New platform to predict prices and optimize BESS systems",
+      "url": "https://www.pv-magazine.com/2026/12/05/new-platform-to-predict-prices-and-optimize-bess-systems/",
+      "date": "2026-12-05T06:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "New Greening presents Enflexa, a platform specializing in price forecasting, BESS optimization, and access to electricity markets. The tool will be offered as a service to third parties and is designed to operate with both standalone BESS…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Putting two and two together",
+      "url": "https://www.pv-magazine.com/2026/12/05/putting-two-and-two-together/",
+      "date": "2026-12-05T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "Every major PV manufacturer has invested in perovskite tandems in one form or another, and while the technology is widely seen as having a role to play in the future of PV, widespread commercial application seems to remain perpetually just…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "NATO shouldn’t wait for consensus to counter Russian attacks",
+      "url": "https://www.atlanticcouncil.org/dispatches/nato-shouldnt-wait-for-consensus-to-counter-russian-attacks/",
+      "date": "2026-12-04T23:32:18+00:00",
+      "author": "Torrey Taussig",
+      "summary": "NATO allies didn’t agree this week on how to deter Russia. Allies are moving their defenses forward nonetheless.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Russia Cites Fake Phone Call to Nix European Role in Peace Talks",
+      "url": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/",
+      "date": "2026-12-04T22:24:32+00:00",
+      "author": "Alexandra Sharp",
+      "summary": "Experts believe a conversation between Burnham and Macron was likely fabricated.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "Russia’s war has transformed Ukraine into Europe’s newest middle power",
       "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/russias-war-has-transformed-ukraine-into-europes-newest-middle-power/",
       "date": "2026-12-04T21:17:23+00:00",
       "author": "Joseph Epstein",
       "summary": "Washington and its allies should base their future European security strategy on Ukraine’s status as an emerging middle power and reject Russian attempts to turn back the clock, writes Joseph Epstein.",
       "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Confident Kim’s State Visit to China",
+      "url": "https://thediplomat.com/2026/12/confident-kims-state-visit-to-china/",
+      "date": "2026-12-04T21:08:00+00:00",
+      "author": "Ankit Panda and Catherine Putz",
+      "summary": "North Korea’s geopolitical confidence is at a high as Kim Jong Un heads home from his first state visit to China.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -189,6 +259,26 @@
       "author": "Howard W. French",
       "summary": "Dominance in this area is a vain pursuit. Just look to 20th-century history.",
       "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "JAI Ho: A Strategic Triad Is Finally Coming Together in the Indo-Pacific",
+      "url": "https://thediplomat.com/2026/12/jai-ho-a-strategic-triad-is-finally-coming-together-in-the-indo-pacific/",
+      "date": "2026-12-04T18:34:00+00:00",
+      "author": "Anupama Vijayakumar",
+      "summary": "The Japan Australia India (JAI) trilateral has stagnated for over a decade. Now, a new momentum has boosted its credibility.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "What Australians Think About China and the US",
+      "url": "https://thediplomat.com/2026/12/what-australians-think-about-china-and-the-us/",
+      "date": "2026-12-04T18:03:00+00:00",
+      "author": "Elena Collinson",
+      "summary": "An ongoing reassessment of the U.S. has not eased Australian security concerns about China, based on new survey data from UTS:ACRI.",
+      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -583,26 +673,6 @@
       "category": "solar"
     },
     {
-      "title": "Denmark increases solar subsidies for multi-storey residential buildings",
-      "url": "https://www.pv-magazine.com/2026/12/04/denmark-increases-solar-subsidies-for-multi-storey-residential-buildings/",
-      "date": "2026-12-04T11:49:07+00:00",
-      "author": "Patrick Jowett",
-      "summary": "Denmark plans to allocate an additional DKK 20 million ($2.9 million) annually from 2027 to 2030 to support solar installations on multi-storey residential buildings.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "Distributed solar gains traction in Bangladesh amid attractive incentives",
-      "url": "https://www.pv-magazine.com/2026/12/04/distributed-solar-gains-traction-in-bangladesh-amid-attractive-incentives/",
-      "date": "2026-12-04T11:32:31+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Government incentives and pressure from global apparel buyers are accelerating rooftop PV adoption in Bangladesh. Industry estimates put industrial rooftop solar capacity at more than 1 GW, with EPC contractors forecasting significant…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "Why the Modi Government Rushed to Pass the Delimitation Bill Using Old Census Data",
       "url": "https://thediplomat.com/2026/12/why-the-modi-government-rushed-to-pass-the-delimitation-bill-using-old-census-data/",
       "date": "2026-12-04T11:27:00+00:00",
@@ -611,26 +681,6 @@
       "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "Researchers use historical cloud patterns to improve solar forecasting",
-      "url": "https://www.pv-magazine.com/2026/12/04/researchers-use-historical-cloud-patterns-to-improve-solar-forecasting/",
-      "date": "2026-12-04T10:39:18+00:00",
-      "author": "Patrick Jowett",
-      "summary": "Research from Greece developed a new solar forecasting model that achieved 15% to 30% lower day-ahead forecasting errors than established approaches across 26 stations spanning polar, temperate, desert, subtropical and tropical climates.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "November irradiance rises in northern Europe as storms cloud the south",
-      "url": "https://www.pv-magazine.com/2026/12/04/november-irradiance-rises-in-northern-europe-as-storms-cloud-the-south/",
-      "date": "2026-12-04T10:37:02+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "In a new weekly update for pv magazine , Solcast, a DNV company, reports that November saw a sharp north–south divide in European solar irradiance, with clear skies driving levels 20–30% above average across northern Europe. Persistent…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "A Conversation With President Nikos Christodoulides of Cyprus",
@@ -707,7 +757,7 @@
       "url": "https://www.ipsnews.net/2026/12/the-un-global-tax-treaty-explained/",
       "date": "2026-12-04T07:57:25+00:00",
       "author": "Aishwarya Bajpai",
-      "summary": "What Is the Treaty? The UN Framework Convention on International Tax Cooperation (UNFCITC) is an attempt to build a new global architecture for taxation, giving developing countries a greater say over how multinationals, wealthy…",
+      "summary": "The UN Framework Convention on International Tax Cooperation (UNFCITC) is an attempt to build a new global architecture for taxation, giving developing countries a greater say over how multinationals, wealthy individuals and cross-border…",
       "source": "Inter Press Service",
       "kind": "world",
       "category": "development"
@@ -733,16 +783,6 @@
       "category": "development"
     },
     {
-      "title": "Prabowo Says That China and Indonesia Have ‘Overlapping Claims’ in South China Sea",
-      "url": "https://thediplomat.com/2026/12/prabowo-says-that-china-and-indonesia-have-overlapping-claims-in-south-china-sea/",
-      "date": "2026-12-04T04:52:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "The Indonesian president's comments appear to mark a shift in Jakarta's policy toward the maritime disputes.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Philippines regulator sets ‘comprehensive rules’ for energy storage as nation targets 65GWh of deployments by 2030",
       "url": "https://www.energy-storage.news/philippines-regulator-sets-comprehensive-rules-for-energy-storage-as-nation-targets-65gwh-of-deployments-by-2030/",
       "date": "2026-12-04T03:44:13+00:00",
@@ -753,16 +793,6 @@
       "category": "storage"
     },
     {
-      "title": "What the ICJ’s Rohingya Genocide Judgment Means for Bangladesh",
-      "url": "https://thediplomat.com/2026/12/what-the-icjs-rohingya-genocide-judgment-means-for-bangladesh/",
-      "date": "2026-12-04T01:58:00+00:00",
-      "author": "Md Faruk Hassain",
-      "summary": "The landmark ruling could bring renewed attention to the Rohingya refugee crisis, but a lasting solution is likely to remain elusive.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "AI data centre boom fuels interest in emerging solid-state transformer technologies, BNEF panel hears",
       "url": "https://www.energy-storage.news/ai-data-centre-boom-fuels-interest-in-emerging-solid-state-transformer-technologies-bnef-panel-hears/",
       "date": "2026-12-04T01:34:19+00:00",
@@ -771,16 +801,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "general"
-    },
-    {
-      "title": "US, Philippines Sign 5-Year Agreement to Bolster Critical Infrastructure, Supply Chains",
-      "url": "https://thediplomat.com/2026/12/us-philippines-sign-5-year-agreement-to-bolster-critical-infrastructure-supply-chains/",
-      "date": "2026-12-03T23:59:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "The Economic Prosperity and Resilience Strategic Objective Agreement is part of the wide-ranging U.S. effort to reduce its reliance on China-centered supply chains.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Huang’s Senate Smackdown",
@@ -821,16 +841,6 @@
       "source": "Canary Media",
       "kind": "analysis",
       "category": "solar"
-    },
-    {
-      "title": "Putin turns to terror tactics as Russia’s invasion falters on the battlefield",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/putin-turns-to-terror-tactics-as-russias-invasion-falters-on-the-battlefield/",
-      "date": "2026-12-03T21:58:02+00:00",
-      "author": "Peter Dickinson",
-      "summary": "The first days of the winter season have witnessed a sudden surge in Russian drone and missile strikes on civilian targets across Ukraine as Putin turns to terror tactics in a bid to rescue his faltering invasion, writes Peter Dickinson.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Michael Caine’s A to Z of British Class",
@@ -911,16 +921,6 @@
       "source": "Utility Dive",
       "kind": "news",
       "category": "nuclear"
-    },
-    {
-      "title": "Trump’s AUKUS Pledge Is Unraveling",
-      "url": "https://foreignpolicy.com/2026/12/03/aukus-australia-alliance-china-navy-nuclear-submarines-shipbuilding/",
-      "date": "2026-12-03T15:22:01+00:00",
-      "author": "Derek Grossman",
-      "summary": "The U.S. Navy’s shipbuilding malaise puts Australia’s promised submarines at risk.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
