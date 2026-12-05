@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T07:55:31+00:00",
+  "fetchedAt": "2026-12-05T18:05:21+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -122,6 +122,56 @@
     }
   ],
   "items": [
+    {
+      "title": "‘Standalone PV is pretty much dead in Germany’",
+      "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
+      "date": "2026-12-05T10:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Industry experts speaking at pv magazine Week Europe 2026 warned that falling solar capture prices, rising financing costs and regulatory uncertainty are fundamentally reshaping Europe’s PV market. Hybrid power purchase agreements, battery…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "‘We can prevent a solar Chernobyl’",
+      "url": "https://www.pv-magazine.com/2026/12/05/we-can-prevent-a-solar-chernobyl/",
+      "date": "2026-12-05T09:30:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Cybersecurity experts speaking at pv magazine Week Europe 2026 warned that AI-driven cyberattacks, ransomware and geopolitical tensions could increasingly threaten solar assets in 2027. They called for stronger cybersecurity standards…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Fraunhofer ISE says 2 GW of batteries could curb German power price spikes",
+      "url": "https://www.pv-magazine.com/2026/12/05/fraunhofer-ise-says-2-gw-of-batteries-could-curb-german-power-price-spikes/",
+      "date": "2026-12-05T09:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Fraunhofer ISE says 2 GW of four-hour battery storage could have reduced Germany’s record day-ahead price to €660 ($715)/MWh during a period of low wind generation, highlighting the role of short-duration storage in managing price spikes.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Chile to supply Japan with synthetic gasoline produced from green hydrogen",
+      "url": "https://www.pv-magazine.com/2026/12/05/chile-to-supply-japan-with-synthetic-gasoline-produced-from-green-hydrogen/",
+      "date": "2026-12-05T08:30:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "HIF Chile and Idemitsu Kosan have signed an agreement to supply synthetic gasoline produced at the Haru Oni demonstration plant in Chile’s Magallanes region. The facility features a 1.2 MW electrolyzer and a 3.4 MW wind turbine.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "wind"
+    },
+    {
+      "title": "France seeks to terminate feed-in tariff contracts for 3.7 GW of solar",
+      "url": "https://www.pv-magazine.com/2026/12/05/france-seeks-to-terminate-feed-in-tariff-contracts-for-3-7-gw-of-solar/",
+      "date": "2026-12-05T08:00:00+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "The French government plans to prematurely terminate 20-year solar feed-in tariff contracts awarded under its 2006 and 2010 incentive schemes. The measure could affect 225,000 PV installations, including residential systems, with renewable…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
     {
       "title": "French-Irish interconnector reaches milestone as converter station goes online",
       "url": "https://www.pv-magazine.com/2026/12/05/french-irish-interconnector-reaches-milestone-as-converter-station-goes-online/",
@@ -563,52 +613,22 @@
       "category": "geopolitics"
     },
     {
-      "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
-      "url": "https://www.pv-magazine.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/",
-      "date": "2026-12-04T12:34:47+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "Chinese PV Industry Brief: Power giants advance 14.24 GW of solar module procurement",
-      "url": "https://www.pv-magazine.com/2026/12/04/chinese-pv-industry-brief-power-giants-advance-14-24-gw-of-solar-module-procurement/",
-      "date": "2026-12-04T12:14:48+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "CHN Energy has launched supplier prequalification for 6 GW of solar modules, while China Three Gorges and China Longyuan Power have shortlisted suppliers for 5.24 GW and 3 GW of modules, respectively. The three procurement programs total…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "The Hydrogen Stream: HydrogenPro files for bankruptcy",
-      "url": "https://www.pv-magazine.com/2026/12/04/the-hydrogen-stream-hydrogenpro-files-for-bankruptcy/",
-      "date": "2026-12-04T12:06:40+00:00",
-      "author": "Sergio Matalucci",
-      "summary": "In other news, Orica and HD Hydrogen have secured financing, and Azerbaijan could start exporting green hydrogen in 2036. Researchers have identified potential underground hydrogen storage capacity in Sicily, while construction has begun…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "TotalEnergies closes purchase of Shell’s Dutch solar and wind parks",
-      "url": "https://www.pv-magazine.com/2026/12/04/totalenergies-closes-purchase-of-shells-dutch-solar-and-wind-parks/",
-      "date": "2026-12-04T12:05:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "TotalEnergies has taken over solar and wind assets in the Netherlands from Shell.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "Beyond a joke: when Caribbean neighbours lack the ‘testicular fortitude’ to stand up to the US | Kenneth Mohammed",
       "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
       "date": "2026-12-04T12:00:53+00:00",
       "author": "Kenneth Mohammed",
       "summary": "The region should be banding together, yet Trinidad and Tobago supported the US’s inhumane embargo on Cuba in a UN vote, while other countries abstained Caribbean people are among the friendliest, most generous in the world, especially…",
       "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936",
+      "date": "2026-12-04T12:00:00+00:00",
+      "author": "",
+      "summary": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+      "source": "UN News",
       "kind": "world",
       "category": "development"
     },
@@ -661,16 +681,6 @@
       "source": "Inter Press Service",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "JinkoSolar files patent suit against Tongwei, JA Solar takes legal action against Longi in Europe",
-      "url": "https://www.pv-magazine.com/2026/12/04/jinkosolar-files-patent-suit-against-tongwei-ja-solar-takes-legal-action-against-longi-in-europe/",
-      "date": "2026-12-04T11:52:15+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "JinkoSolar and JA have initiated separate patent proceedings against Tongwei and Longi, respectively, at Europe’s Unified Patent Court (UPC), marking a renewed wave of intellectual property disputes among Chinese solar manufacturers…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "Why the Modi Government Rushed to Pass the Delimitation Bill Using Old Census Data",
@@ -1283,16 +1293,6 @@
       "category": "development"
     },
     {
-      "title": "World News in Brief: More food than ever but hunger persists, Gaza floods, displacement in Mozambique",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168920",
-      "date": "2026-12-02T12:00:00+00:00",
-      "author": "",
-      "summary": "Despite major gains in farm production and global trade over the past 25 years, hundreds of millions of people are still going hungry, the UN Food and Agriculture Organization (FAO) said in its annual report on food and agriculture…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "Trapped, duped, coerced: the 50m people living in modern slavery",
       "url": "https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years",
       "date": "2026-12-02T11:00:29+00:00",
@@ -1333,6 +1333,16 @@
       "category": "geopolitics"
     },
     {
+      "title": "After American Primacy",
+      "url": "https://www.foreignaffairs.com/united-states/after-american-primacy",
+      "date": "2026-12-02T09:00:00+00:00",
+      "author": "Ben Rhodes",
+      "summary": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the…",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
       "title": "How the Cartels Are Infiltrating Africa",
       "url": "https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa",
       "date": "2026-12-02T09:00:00+00:00",
@@ -1348,16 +1358,6 @@
       "date": "2026-12-02T09:00:00+00:00",
       "author": "Jeremy Shapiro",
       "summary": "A new security architecture for after the Ukraine war.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "After American Primacy",
-      "url": "https://www.foreignaffairs.com/united-states/after-american-primacy",
-      "date": "2026-12-02T09:00:00+00:00",
-      "author": "Ben Rhodes",
-      "summary": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the…",
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
