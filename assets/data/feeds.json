@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T00:10:18+00:00",
+  "fetchedAt": "2026-12-06T07:41:28+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -12,9 +12,8 @@
       "name": "pv magazine",
       "site": "https://www.pv-magazine.com/",
       "kind": "news",
-      "ok": false,
-      "count": 10,
-      "error": "https://www.pv-magazine.com/feed/: HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "count": 10
     },
     {
       "name": "Energy-Storage.news",
@@ -123,6 +122,16 @@
     }
   ],
   "items": [
+    {
+      "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
+      "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
+      "date": "2026-12-06T06:00:47+00:00",
+      "author": "Annie Kelly and Alex Atack",
+      "summary": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November In the early hours of 12 November, Dr Goher Rahbour, a British doctor two…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
     {
       "title": "‘Standalone PV is pretty much dead in Germany’",
       "url": "https://www.pv-magazine.com/2026/12/05/standalone-pv-is-pretty-much-dead-in-germany/",
@@ -1659,16 +1668,6 @@
       "date": "2026-11-30T07:00:30+00:00",
       "author": "Isabel Choat",
       "summary": "Exclusive: Prominent human rights experts surveyed by the Guardian warn of the ‘weaponising of morality’ amid rise in well-funded networks reversing progress on the rights of women and minority groups Attacks on women’s rights around the…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-      "date": "2026-11-30T05:00:30+00:00",
-      "author": "Mohamed Gabobe and Mark Townsend",
-      "summary": "Guardian investigation reveals undeclared UAE strikes targeting Islamic State from an airbase shared with the US, which appear to have caused the deaths of innocent people The US and the United Arab Emirates (UAE) appear to be coordinating…",
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
