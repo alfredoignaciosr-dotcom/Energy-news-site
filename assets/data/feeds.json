@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T18:05:21+00:00",
+  "fetchedAt": "2026-12-06T00:10:18+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -12,8 +12,9 @@
       "name": "pv magazine",
       "site": "https://www.pv-magazine.com/",
       "kind": "news",
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 10,
+      "error": "https://www.pv-magazine.com/feed/: HTTPError: HTTP Error 503: Service Unavailable"
     },
     {
       "name": "Energy-Storage.news",
