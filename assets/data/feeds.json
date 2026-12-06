@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T07:41:28+00:00",
+  "fetchedAt": "2026-12-06T17:56:34+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,12 +123,52 @@
   ],
   "items": [
     {
+      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
+      "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
+      "date": "2026-12-06T11:10:41+00:00",
+      "author": "Utility Dive's studioID",
+      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
       "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
       "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
       "date": "2026-12-06T06:00:47+00:00",
       "author": "Annie Kelly and Alex Atack",
       "summary": "British surgeon Goher Rahbour was among those working at Nasser hospital, which serves half of the territory’s population, when an Israeli airstrike hit in November In the early hours of 12 November, Dr Goher Rahbour, a British doctor two…",
       "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Indonesia: HIV treatment coverage jumps by nearly 50%",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
+      "date": "2026-12-05T12:00:00+00:00",
+      "author": "",
+      "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+      "date": "2026-12-05T12:00:00+00:00",
+      "author": "",
+      "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "‘Paralysed’ Security Council stalls UN chief election",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+      "date": "2026-12-05T12:00:00+00:00",
+      "author": "",
+      "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to elect a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31…",
+      "source": "UN News",
       "kind": "world",
       "category": "development"
     },
@@ -1043,26 +1083,6 @@
       "category": "development"
     },
     {
-      "title": "Strongest El Niño on record pushes temperatures into uncharted territory, UN warns",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168922",
-      "date": "2026-12-03T12:00:00+00:00",
-      "author": "",
-      "summary": "The strongest El Niño on record is already taking its toll on communities worldwide and the worst may be yet to come, the UN weather agency warned on Thursday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "New plan centres persons with disabilities at heart of aid response",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168921",
-      "date": "2026-12-03T12:00:00+00:00",
-      "author": "",
-      "summary": "Persons with disabilities must be at the heart of humanitarian action, the UN aid coordination office, OCHA, said on Thursday, launching a new initiative that promotes disability inclusion even as funding cuts threaten support to those…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
       "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
       "date": "2026-12-03T11:45:32+00:00",
@@ -1293,16 +1313,6 @@
       "category": "development"
     },
     {
-      "title": "Communities in Mexico tackle climate change ‘for our children and grandchildren’",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168912",
-      "date": "2026-12-02T12:00:00+00:00",
-      "author": "",
-      "summary": "In Tabasco, Mexico, local communities are restoring coastal ecosystems to strengthen resilience and reduce the risk of disasters.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "Trapped, duped, coerced: the 50m people living in modern slavery",
       "url": "https://www.theguardian.com/global-development/2026/dec/02/50m-people-still-living-in-slavery-convention-100-years",
       "date": "2026-12-02T11:00:29+00:00",
@@ -1441,16 +1451,6 @@
       "source": "Canary Media",
       "kind": "analysis",
       "category": "policy"
-    },
-    {
-      "title": "SEIA ups 5-year US energy storage forecast amid industry tailwinds",
-      "url": "https://www.utilitydive.com/news/seia-ups-5-year-us-energy-storage-forecast-amid-industry-tailwinds/876038/",
-      "date": "2026-12-01T18:30:34+00:00",
-      "author": "Brian Martucci",
-      "summary": "Eleven states have already exceeded annual storage deployment records, according to the trade group’s latest report. A separate market outlook hints at higher pricing in 2027, however.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "storage"
     },
     {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
