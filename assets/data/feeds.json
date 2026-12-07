@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T17:56:34+00:00",
+  "fetchedAt": "2026-12-07T00:18:56+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -122,6 +122,26 @@
     }
   ],
   "items": [
+    {
+      "title": "The Eisenkot Doctrine",
+      "url": "https://www.foreignaffairs.com/israel/eisenkot-doctrine",
+      "date": "2026-12-06T20:30:00+00:00",
+      "author": "David Makovsky",
+      "summary": "How Israel’s national security strategy will change.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Deadly fighting derails Ebola response in DR Congo",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
+      "date": "2026-12-06T12:00:00+00:00",
+      "author": "",
+      "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
     {
       "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
       "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
@@ -1073,16 +1093,6 @@
       "category": "development"
     },
     {
-      "title": "UN condemns drone strike on humanitarian guesthouse in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168923",
-      "date": "2026-12-03T12:00:00+00:00",
-      "author": "",
-      "summary": "The top United Nations official in Sudan urged warring parties to protect aid workers after a drone hit a humanitarian guesthouse in Nyala on Wednesday night.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "Verse claims industry first as NVIDIA grid signal triggers dispatch of battery storage for AI data centre application",
       "url": "https://www.energy-storage.news/verse-claims-industry-first-as-nvidia-grid-signal-triggers-dispatch-of-battery-storage-for-ai-data-centre-application/",
       "date": "2026-12-03T11:45:32+00:00",
@@ -1719,16 +1729,6 @@
       "author": "",
       "summary": "In this episode, panelists discuss the geopolitical factors shaping the European defense landscape, how innovations in artificial intelligence and autonomous weapons are changing the nature of deterrence, and what these shifts mean for…",
       "source": "Council on Foreign Relations",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The U.S.-China Endgame on AI",
-      "url": "https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer",
-      "date": "2026-11-27T09:00:00+00:00",
-      "author": "Matt Sheehan, Scott Singer",
-      "summary": "How to avoid a tech-fueled catastrophe.",
-      "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
     },
