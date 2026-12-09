@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T05:51:48+00:00",
+  "fetchedAt": "2026-12-09T21:11:39+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -123,24 +123,554 @@
   ],
   "items": [
     {
-      "title": "Puerto Rico’s PV capacity tops 1.82 GW",
-      "url": "https://www.pv-magazine.com/2026/12/09/puerto-rico-to-see-increased-demand-for-on-site-solar-and-storage-in-2027/",
-      "date": "2026-12-09T05:30:57+00:00",
-      "author": "Ryan Kennedy",
-      "summary": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts.",
+      "title": "What Surprised Us in 2026",
+      "url": "https://warontherocks.com/what-surprised-us-in-2026/",
+      "date": "2026-12-09T19:30:35+00:00",
+      "author": "Kerry Boyd Anderson",
+      "summary": "The past year brought some major developments in international affairs, including the U.S. capture and removal of Venezuelan President Nicolás Maduro, war with Iran and its many consequences, the Houthis capturing more territory in Yemen…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "New York governor is finally about to make a call on balcony solar bill",
+      "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill",
+      "date": "2026-12-09T19:30:00+00:00",
+      "author": "Alison F. Takemura",
+      "summary": "In May, the New York Legislature overwhelmingly passed a balcony solar bill to let people install small plug-in systems themselves to lower their energy costs. Gov. Kathy Hochul (D) still hasn’t signed the measure — but that could soon…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "policy"
+    },
+    {
+      "title": "Georgia’s Pro-Russian Government Is Banning Opposition Parties",
+      "url": "https://foreignpolicy.com/2026/12/09/georgia-opposition-ban-parties-protests/",
+      "date": "2026-12-09T18:16:26+00:00",
+      "author": "Ani Chkhikvadze",
+      "summary": "A rapidly entrenching autocracy threatens a once-thriving state.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The First Lady of Sierra Leone’s Escape from Early Marriage",
+      "url": "https://www.ipsnews.net/2026/12/the-first-lady-of-sierra-leones-escape-from-early-marriage/",
+      "date": "2026-12-09T17:46:47+00:00",
+      "author": "Stephanie Parker",
+      "summary": "To most people, Dr Fatima Maada Bio is a fierce advocate for girls and women. In her tenure as the First Lady of the Republic of Sierra Leone, she has created a campaign called ‘Hands Off Our Girls’. A movement that focuses on eradicating…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
+      "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
+      "date": "2026-12-09T17:38:30+00:00",
+      "author": "Utility Dive's studioID",
+      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "BoS: Optimizing costs",
+      "url": "https://www.pv-magazine.com/2026/12/09/bos-optimizing-costs/",
+      "date": "2026-12-09T17:00:00+00:00",
+      "author": "wpengine",
+      "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for BoS. Keep an eye out for the other categories being shared this week.",
       "source": "pv magazine",
       "kind": "news",
       "category": "solar"
     },
     {
-      "title": "How AI turns utility-scale solar drone imagery into field action",
-      "url": "https://www.pv-magazine.com/2026/12/09/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action/",
-      "date": "2026-12-09T05:27:49+00:00",
-      "author": "Ryan Kennedy",
-      "summary": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors.",
+      "title": "Massachusetts municipal VPP adds another battery option",
+      "url": "https://www.utilitydive.com/news/massachusetts-municipal-vpp-adds-another-battery-option/876824/",
+      "date": "2026-12-09T15:59:39+00:00",
+      "author": "Brian Martucci",
+      "summary": "Participants will be able to opt out of individual events and maintain 20% of their battery in reserve for backup during outages, according to FranklinWH, the hardware manufacturer.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Monsson on Romania and CEE BESS market development, supplier dynamics, and building in-house capabilities",
+      "url": "https://www.energy-storage.news/monsson-on-romania-and-cee-bess-market-development-supplier-dynamics-and-building-in-house-capabilities/",
+      "date": "2026-12-09T15:29:08+00:00",
+      "author": "Cameron Murray",
+      "summary": "The Romanian grid-scale market has emerged as one of Europe’s busiest in the past few years, but what are the views and strategy of one of its early-movers?",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Germany expects renewables to supply 59% of electricity in 2026",
+      "url": "https://www.pv-magazine.com/2026/12/09/germany-expects-renewables-to-supply-59-of-electricity-in-2026-2/",
+      "date": "2026-12-09T15:00:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "The German government forecasts 314.5 TWh of renewable electricity generation in 2026, up 7.9% year over year, with solar power output expected to reach 105.6 TWh and photovoltaic installations to add 18.5 GW.",
       "source": "pv magazine",
       "kind": "news",
       "category": "solar"
+    },
+    {
+      "title": "NextPower Energy Storage targets 20-30% growth, standalone division gaining traction post-acquisition",
+      "url": "https://www.energy-storage.news/nextpower-energy-storage-targets-20-30-growth-standalone-division-gaining-traction-post-acquisition/",
+      "date": "2026-12-09T14:58:11+00:00",
+      "author": "April Bonner",
+      "summary": "Energy-Storage.news Premium catches up with Tom Cornell, CEO of Energy Storage at solar and battery energy storage system (BESS) solutions provider NextPower, at RE+ 2026, in Las Vegas, Nevada, US.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+      "url": "https://www.utilitydive.com/news/nextera-dominion-merger-agreement-south-carolina/876809/",
+      "date": "2026-12-09T14:57:14+00:00",
+      "author": "Ethan Howland",
+      "summary": "The settlement agreement centers on ending a $494 million nuclear surcharge on customer bills. South Carolina regulators are slated to vote on the merger by the end of January.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "nuclear"
+    },
+    {
+      "title": "Italy-based BESS operator PLT energia reaches financial close on 480MWh Texas project",
+      "url": "https://www.energy-storage.news/italy-based-bess-operator-plt-energia-reaches-financial-close-on-480mwh-texas-project/",
+      "date": "2026-12-09T14:55:54+00:00",
+      "author": "April Bonner",
+      "summary": "Italian independent energy storage operator PLT energia has announced financial close of a 240MW/480MWh energy storage project in Fisher County, Texas, US.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Canadian Solar BESS backlog hits US$3.1 billion, shipments rise 29% but developer subsidiary’s challenges take toll",
+      "url": "https://www.energy-storage.news/canadian-solar-bess-backlog-hits-us3-1-billion-shipments-rise-29-but-developer-subsidiarys-challenges-take-toll/",
+      "date": "2026-12-09T14:54:45+00:00",
+      "author": "Shreeyashi Ojha",
+      "summary": "Solar cell and module manufacturer Canadian Solar has reported a 31% year-on-year decline in solar module sales in Q3 2026 and highlighted a liquidity crunch in its project subsidiary, Recurrent Energy.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "‘Skinny deals’ are the path forward for the US–Mexico economic relationship",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/skinny-deals-are-the-path-forward-for-the-us-mexico-economic-relationship/",
+      "date": "2026-12-09T14:30:00+00:00",
+      "author": "Roy Blunt and Rogelio Ramirez de la O",
+      "summary": "As 2026 comes to an end, there is still an opportunity for the United States and Mexico to reach interim, or \"skinny,\" deals regarding steel and aluminum, autos, and pending Section 301 tariffs to strengthen regional competitiveness and…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Quad Is Back. Now It Has to Learn to Play Its Hand.",
+      "url": "https://thediplomat.com/2026/12/the-quad-is-back-now-it-has-to-learn-to-play-its-hand/",
+      "date": "2026-12-09T14:13:00+00:00",
+      "author": "Riaan Dhankhar",
+      "summary": "The China-U.S. rapprochement is dominating headlines, but the Quad can still strengthen Trump's hand with Xi.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The Dangerous Mirage of AI Dominance",
+      "url": "https://foreignpolicy.com/2026/12/09/artificial-intelligence-ai-mirage-danger-united-states-china/",
+      "date": "2026-12-09T14:06:00+00:00",
+      "author": "Michael J. Mazarr",
+      "summary": "Beating China in the AI race can’t single-handedly secure a lasting geopolitical advantage on its own. But trying might come at a lasting cost.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Voltec unveils framed solar module weighing just 7.5 kg",
+      "url": "https://www.pv-magazine.com/2026/12/09/voltec-unveils-framed-solar-module-weighing-just-7-5-kg/",
+      "date": "2026-12-09T14:05:07+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "Voltec Solar’s new bifacial module weighs just 7.5 kg, including its beveled aluminum frame, and offers a power output of 160 W to 170 W. It measures 1,970 mm x 405 mm, features 36 G12R monocrystalline half-cut cells, and is available with…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "date": "2026-12-09T14:00:00+00:00",
+      "author": "",
+      "summary": "Alaska's transportation fuel market is heavily influenced by its vast geography, subarctic climate, and rugged terrain. Jet fuel demand is particularly strong in Alaska because air travel is necessary to connect remote communities…",
+      "source": "EIA Today in Energy",
+      "kind": "analysis",
+      "category": "oilgas"
+    },
+    {
+      "title": "Excluding Noncitizen Migrants from the 2030 U.S. Population Census Would Be a Grave Mistake",
+      "url": "https://www.ipsnews.net/2026/12/excluding-noncitizen-migrants-from-the-2030-u-s-population-census-would-be-a-grave-mistake/",
+      "date": "2026-12-09T13:58:18+00:00",
+      "author": "Joseph Chamie",
+      "summary": "The Trump administration has proposed excluding many noncitizen migrants who lack lawful permanent resident status from the 2030 decennial population census. Such an exclusion would be a grave mistake, representing a significant departure…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "China’s Test an Escalation in Space Weaponization",
+      "url": "https://thediplomat.com/2026/12/chinas-test-an-escalation-in-space-weaponization/",
+      "date": "2026-12-09T13:56:00+00:00",
+      "author": "Rajeswari Pillai Rajagopalan",
+      "summary": "China’s testing of an on-orbit kinetic anti-satellite system marks an important shift from its earlier ground-based ASAT capability.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "South Korean utility rewards households for using power in solar hours",
+      "url": "https://www.pv-magazine.com/2026/12/09/south-korean-utility-rewards-households-for-using-power-in-solar-hours/",
+      "date": "2026-12-09T13:45:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Korea Electric Power Corp. (Kepco) says it will extend its midday appliance-cashback pilot into spring 2027, after launching a tariff that halves Jeju island's power prices during renewable surpluses.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "China’s AI Development Hits a Critical Crossroads",
+      "url": "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/",
+      "date": "2026-12-09T13:40:00+00:00",
+      "author": "Kung Chan and Yang Xite",
+      "summary": "As Washington continues to tighten technological restrictions, China’s AI industry is being squeezed on three fronts.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Competition could save Texas ratepayers up to $22B on transmission",
+      "url": "https://www.utilitydive.com/news/heres-a-plan-to-save-texas-ratepayers-up-to-22-billion-in-transmission-co/876650/",
+      "date": "2026-12-09T13:26:24+00:00",
+      "author": "Barry Smitherman",
+      "summary": "Texans deserve an answer to a simple question: Are we getting the best price for new infrastructure? Under current law, we never ask, says former PUCT chair Barry Smitherman.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Egypt launches 1 GW rooftop solar initiative targeting 7,000 factories",
+      "url": "https://www.pv-magazine.com/2026/12/09/egypt-launches-1-gw-rooftop-solar-initiative-targeting-7000-factories/",
+      "date": "2026-12-09T13:10:00+00:00",
+      "author": "Patrick Jowett",
+      "summary": "Egypt’s new five-year financing initiative for rooftop solar at factories offers subsidized loans and a 20-year power purchase agreement option through qualified energy developers.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "‘They want to destroy the forest’: the Nicaraguans exiled by a dictator’s violent gold rush",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega",
+      "date": "2026-12-09T13:00:39+00:00",
+      "author": "Euan Wallace",
+      "summary": "Armed settlers, encouraged by Daniel Ortega’s deregulation, are violently driving Indigenous people away to exploit protected lands Rumsik* is huddled in the corner of a cafe in San José, Costa Rica, traffic noise rushing in through an…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Invasive Non-native Species Escape the Public Eye",
+      "url": "https://www.ipsnews.net/2026/12/invasive-non-native-species-escape-the-public-eye/",
+      "date": "2026-12-09T12:57:40+00:00",
+      "author": "Emilio Godoy",
+      "summary": "When the indigenous Mayan fisherman Rigoberto Chan hears talk of invasive species, he immediately thinks of the lionfish (Pterois volitans). “We pull out lionfish almost every day. We have to, because it eats everything on the reef, the…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Peru unveils $11.1 billion power and grid investment pipeline",
+      "url": "https://www.pv-magazine.com/2026/12/09/peru-unveils-11-1-billion-power-and-grid-investment-pipeline/",
+      "date": "2026-12-09T12:27:16+00:00",
+      "author": "Brian Publicover",
+      "summary": "Peru's Ministry of Energy and Mines has presented an investment pipeline worth $11.083 billion, including 11 solar plants, five wind farms and 115 additional solar and wind projects with approved pre-operational studies.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "oilgas"
+    },
+    {
+      "title": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
+      "date": "2026-12-09T12:00:00+00:00",
+      "author": "",
+      "summary": "Civilians had gathered in an underground school in Komyshuvakha, a frontline settlement in Ukraine’s Zaporizhzhia region, to collect humanitarian aid on 2 November when Russian aerial glide bombs struck, collapsing the structure and…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "UN rights chief warns of worsening conflicts, shrinking freedoms",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
+      "date": "2026-12-09T12:00:00+00:00",
+      "author": "",
+      "summary": "From Sudanese youngsters risking their lives to deliver aid to an Indigenous radio journalist in Mexico who survived an assassination attempt, human rights activists are showing extraordinary courage amid growing threats to fundamental…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Security Council LIVE: Continued fighting in DR Congo impacts Ebola response",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168966",
+      "date": "2026-12-09T12:00:00+00:00",
+      "author": "",
+      "summary": "The UN Security Council met on Wednesday to discuss the situation in the Democratic Republic of the Congo (DRC) against the backdrop of the country’s worst Ebola outbreak, with nearly 13,000 cases and more than 6,000 deaths since May.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Malaria efforts have saved 15 million lives since 2000 – but progress is slowing",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168965",
+      "date": "2026-12-09T12:00:00+00:00",
+      "author": "",
+      "summary": "Global efforts to fight malaria have prevented an estimated 2.5 billion cases and saved 15 million lives since 2000, the World Health Organization (WHO) said on Wednesday.",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "date": "2026-12-09T12:00:00+00:00",
+      "author": "",
+      "summary": "When Hollywood star Matt Damon met a schoolgirl in rural Zambia who dreamed of becoming a nurse, he had a flashback to being 14. On Wednesday he told the UN Water Conference in Abu Dhabi that without a well near her remote home, she would…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Work underway on 262 MW solar-plus-storage project in Romania",
+      "url": "https://www.pv-magazine.com/2026/12/09/work-underway-on-262-mw-solar-plus-storage-project-in-romania/",
+      "date": "2026-12-09T11:57:39+00:00",
+      "author": "Patrick Jowett",
+      "summary": "Eurowind Energy and Enevo have started construction of a 262 MW solar project to be paired with a 110 MW/440 MWh battery energy storage system in southern Romania.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "“Nothing left in my bag”: The impact of US aid cuts on Malawi’s HIV front line",
+      "url": "https://www.thenewhumanitarian.org/news-feature/2026/12/09/nothing-left-my-bag-impact-us-aid-cuts-malawis-hiv-front-line",
+      "date": "2026-12-09T11:53:39+00:00",
+      "author": "Kenneth Zindondo",
+      "summary": "The community outreach networks linking at-risk communities to testing and prevention have collapsed.",
+      "source": "The New Humanitarian",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Dualsun showcases residential solar module resistant to 5 cm hailstones",
+      "url": "https://www.pv-magazine.com/2026/12/09/dualsun-showcases-residential-solar-module-resistant-to-5-cm-hailstones/",
+      "date": "2026-12-09T11:38:50+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "The 500 W all-black TOPCon module features reinforced glass supplied by French manufacturer Aurys and a guaranteed minimum efficiency of 22.15%. It is undergoing certification to qualify for France’s reduced VAT rate of 5.5%, with…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Fox ESS launches all-in-one residential battery storage series supporting 200% PV oversizing",
+      "url": "https://www.pv-magazine.com/2026/12/09/fox-ess-launches-all-in-one-residential-battery-storage-series-supporting-200-pv-oversizing/",
+      "date": "2026-12-09T11:30:37+00:00",
+      "author": "Emiliano Bellini",
+      "summary": "The Chinese manufacturer’s new Avocado series features hybrid inverters with power outputs ranging from 5 kW to 10 kW and battery storage capacities of 10.24 kWh and 14.9 kWh. The systems support parallel operation, enabling a maximum…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Swiss lawmakers move to preserve minimum payments for solar",
+      "url": "https://www.pv-magazine.com/2026/12/09/swiss-lawmakers-move-to-preserve-minimum-payments-for-solar/",
+      "date": "2026-12-09T11:30:00+00:00",
+      "author": "Brian Publicover",
+      "summary": "Switzerland's Council of States has voted to retain minimum remuneration for solar installations up to 150 kW, while rejecting an electricity agreement with the European Union that would deepen the country's integration into the European…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "date": "2026-12-09T11:00:37+00:00",
+      "author": "Tracy McVeigh",
+      "summary": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Germany: LEAG and Sungrow agree 4GWh project, TSOs complete first grid connection overhaul",
+      "url": "https://www.energy-storage.news/germany-leag-sungrow-agree-4gwh-project-tsos-complete-first-grid-connection-overhaul/",
+      "date": "2026-12-09T10:41:33+00:00",
+      "author": "Cameron Murray",
+      "summary": "Power firm LEAG has agreed a deal with inverter and BESS firm Sungrow for a 1GW/4GWh project in Germany, shortly after the country’s TSOs offered new grid connections following a new project maturity assessment process.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "The UN Refugee Convention Faces Its Toughest Test — Survival at 75",
+      "url": "https://www.ipsnews.net/2026/12/the-un-refugee-convention-faces-its-toughest-test-survival-at-75/",
+      "date": "2026-12-09T10:29:09+00:00",
+      "author": "Neha Banka",
+      "summary": "On a cold Thursday afternoon in October, the headquarters of the United Nations High Commissioner for Refugees (UNHCR) in Geneva appears to be largely empty. At first glance, the silence seems to mirror the mounting pressures facing the…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+      "url": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+      "date": "2026-12-09T10:22:00+00:00",
+      "author": "Simon Evans",
+      "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
+      "source": "Carbon Brief",
+      "kind": "analysis",
+      "category": "oilgas"
+    },
+    {
+      "title": "How to Repair America’s Seismic Rupture With South Africa",
+      "url": "https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/",
+      "date": "2026-12-09T10:20:28+00:00",
+      "author": "J. Stephen Morrison and Jirair Ratevosian",
+      "summary": "Decades of distrust have burst into the open. Here’s what to do now.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "In Ukraine, the ‘King of Battle’ Fights for Its Crown",
+      "url": "https://foreignpolicy.com/2026/12/09/ukraine-war-artillery-russia-drones-warfare/",
+      "date": "2026-12-09T10:00:36+00:00",
+      "author": "Sam Skove",
+      "summary": "Ukraine increasingly relies on drones, but old-school cannons have found a niche.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "COP31 Failure Reveals Two Stark Divisions",
+      "url": "https://www.ipsnews.net/2026/12/cop31-failure-reveals-two-stark-divisions/",
+      "date": "2026-12-09T09:29:47+00:00",
+      "author": "Andrew Firmin",
+      "summary": "The COP31 climate summit in Antalya, Turkey revealed two clear dividing lines. The first is between the majority of states that want to phase out fossil fuels and the powerful minority that don’t. This division meant that after two days of…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "At Chiyobola Dam, a First Look at What Zambia’s USD 25.1bn Climate Plan Must Deliver",
+      "url": "https://www.ipsnews.net/2026/12/at-chiyobola-dam-a-first-look-at-what-zambias-usd-25-1bn-climate-plan-must-deliver/",
+      "date": "2026-12-09T09:02:40+00:00",
+      "author": "Friday Phiri",
+      "summary": "As El Niño threatens to bring drier conditions to southern Zambia, a rehabilitated dam in Monze District shows what climate investment can look like on the ground. The next test is whether Zambia can finance more projects like it and keep…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Why PM Modi Visited a Disputed Hill in Tamil Nadu on December 6",
+      "url": "https://thediplomat.com/2026/12/why-pm-modi-visited-a-disputed-hill-in-tamil-nadu-on-december-6/",
+      "date": "2026-12-09T09:02:00+00:00",
+      "author": "Sudha Ramachandran",
+      "summary": "Hindutva outfits appear to be replicating their “Ayodhya strategy” to gain a toehold in the southern Indian state.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "China’s Hidden Cyber Risk",
+      "url": "https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk",
+      "date": "2026-12-09T09:00:00+00:00",
+      "author": "Eugenio Benincasa, Mei Danowski, Adam Segal",
+      "summary": "Beijing’s hackers for hire complicate AI cooperation with America.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The New MAD",
+      "url": "https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl",
+      "date": "2026-12-09T09:00:00+00:00",
+      "author": "Michael C. Horowitz, Colin H. Kahl",
+      "summary": "Technology is making war less effective—and less likely.",
+      "source": "Foreign Affairs",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Indonesia’s state electricity company signs wind-plus-battery PPAs with developer Vena Energy",
+      "url": "https://www.energy-storage.news/indonesias-state-electricity-company-signs-wind-plus-battery-ppas-with-developer-vena-energy/",
+      "date": "2026-12-09T08:54:40+00:00",
+      "author": "Andy Colthorpe",
+      "summary": "Indonesia’s national electric utility, PT Perusahaan Listrik Negara (PLN), has signed power purchase agreements (PPAs) to support hybrid wind power and battery storage.",
+      "source": "Energy-Storage.news",
+      "kind": "news",
+      "category": "storage"
+    },
+    {
+      "title": "Rethinking European Collective Defense, Without Relying as Much on America",
+      "url": "https://warontherocks.com/rethinking-european-collective-defense-without-relying-as-much-on-america/",
+      "date": "2026-12-09T08:30:52+00:00",
+      "author": "Aylin Matlé",
+      "summary": "With increasing threats, sabotage, and disruptions traceable to Russia, Europeans increasingly wonder if they are living in peace anymore. Whether it is drones entering allied airspace or carrying explosives into the Leipzig airport of…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "California to speed up grid connections for EV-charging hubs and more",
+      "url": "https://www.canarymedia.com/articles/electrification/california-flexible-service-connections-ev-charging",
+      "date": "2026-12-09T08:30:00+00:00",
+      "author": "Jeff St. John",
+      "summary": "To get off fossil fuels, California needs to bring a lot more electric equipment online, from big EV-charging hubs to residential heat pumps. A fresh decision from regulators will make it faster and cheaper to do that without overwhelming…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "ev"
+    },
+    {
+      "title": "Duke Energy set to build battery bigger than its entire storage fleet",
+      "url": "https://www.canarymedia.com/articles/batteries/duke-energy-builds-big-battery",
+      "date": "2026-12-09T08:30:00+00:00",
+      "author": "Julian Spector",
+      "summary": "Grid batteries are transforming the U.S. power sector and growing faster than even their most enthusiastic boosters had hoped . But that growth hasn’t been evenly distributed. The wholesale markets in California and Texas host the lion’s…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "storage"
+    },
+    {
+      "title": "Hotbed: The future of US geothermal energy is emerging in rural Utah",
+      "url": "https://www.canarymedia.com/articles/geothermal/hotbed-us-geothermal-energy-utah",
+      "date": "2026-12-09T08:30:00+00:00",
+      "author": "Maria Gallucci",
+      "summary": "In the vast desert valley that stretches between craggy mountain peaks in southern Utah, rows of glimmering solar panels multiply by the day beneath the blazing sun. Tall wind turbines turn hypnotically overhead, propelled by gusts strong…",
+      "source": "Canary Media",
+      "kind": "analysis",
+      "category": "wind"
+    },
+    {
+      "title": "‘Extremist’ Polish group accused of ‘witch-hunt’ against abortion and LGBTQ rights groups in Africa",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/polish-religious-conservative-africa-tanzania-ordo-iuris-lgbtq-abortion-sexual-reproductive-rights",
+      "date": "2026-12-09T06:00:03+00:00",
+      "author": "Weronika Strzyżyńska and Isabel Choat",
+      "summary": "As it opens an office in Tanzania, Ordo Iuris has issued a ‘hitlist’ survey asking for names of rights organisations across 32 African countries An “extremist” legal organisation from Europe has registered a branch in Tanzania, joining a…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Anger Against Indonesia Erupts in Papua",
+      "url": "https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/",
+      "date": "2026-12-09T06:00:00+00:00",
+      "author": "Joseph Rachman",
+      "summary": "Jakarta’s top-down approach may have fueled the long-standing conflict.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
     },
     {
       "title": "Afghan women cannot be seen, heard or even named | Zahra Nader",
@@ -151,16 +681,6 @@
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "Manufacturing: Framing an industry need",
-      "url": "https://www.pv-magazine.com/2026/12/09/manufacturing-framing-an-industry-need/",
-      "date": "2026-12-09T05:00:00+00:00",
-      "author": "wpengine",
-      "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up. Keep an eye out for the other categories being shared this…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
@@ -253,14 +773,34 @@
       "category": "storage"
     },
     {
-      "title": "Sustainability: Promising potential",
-      "url": "https://www.pv-magazine.com/2026/12/08/sustainability-promising-potential/",
-      "date": "2026-12-08T17:00:00+00:00",
-      "author": "wpengine",
-      "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today it's time for Sustainability. Keep an eye out for the other categories being shared this week.",
-      "source": "pv magazine",
+      "title": "Carbon capture not financially viable without strict regulation, stakeholders say",
+      "url": "https://www.utilitydive.com/news/carbon-capture-not-financially-viable-without-strict-regulation-stakeholde/876710/",
+      "date": "2026-12-08T17:34:46+00:00",
+      "author": "Brian Martucci",
+      "summary": "Advocates of the technology say CCS can be added to new gas-fired power plants. But with rising costs for labor and equipment, few in the U.S. appear willing to pay an additional premium.",
+      "source": "Utility Dive",
       "kind": "news",
-      "category": "solar"
+      "category": "policy"
+    },
+    {
+      "title": "What Does the Jensen Huang Affair Mean for China-US Relations?",
+      "url": "https://thediplomat.com/2026/12/what-does-the-jensen-huang-affair-mean-for-china-us-relations/",
+      "date": "2026-12-08T17:16:00+00:00",
+      "author": "You Wang",
+      "summary": "As Huang faced Senate questioning, the real revelation was how fragile China-U.S. relations truly are.",
+      "source": "The Diplomat",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Electrify America confirms life beyond VW’s 10-year funding commitment",
+      "url": "https://www.utilitydive.com/news/electrify-america-confirms-life-beyond-vws-10-year-funding-commitment/876707/",
+      "date": "2026-12-08T16:42:00+00:00",
+      "author": "Bengt Halvorson",
+      "summary": "The EV fast-charging network, created as part of Volkswagen’s 2016 multibillion-dollar diesel emissions settlement, plans to keep expanding past its original runway.",
+      "source": "Utility Dive",
+      "kind": "news",
+      "category": "ev"
     },
     {
       "title": "#AtlanticDebrief – What is Europe’s new playbook for the Mediterranean? | A Debrief from Commissioner Dubravka Šuica",
@@ -273,11 +813,11 @@
       "category": "geopolitics"
     },
     {
-      "title": "Enhanced geothermal: too risky to finance, too important not to",
+      "title": "Enhanced geothermal is too risky to finance, but too important not to",
       "url": "https://www.utilitydive.com/news/too-risky-to-finance-too-important-not-to-1/876585/",
       "date": "2026-12-08T15:59:59+00:00",
       "author": "Abigail Kaufman",
-      "summary": "Accomplishing our clean energy goals will require financing emerging technologies, rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
+      "summary": "Accomplishing our clean-energy goals will require financing emerging technologies rather than solely scaling up technologies that are already bankable, writes Abigail Kaufman at CleanCapital.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "general"
@@ -311,16 +851,6 @@
       "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "US solar capacity tops 300 GW as developers secure 250 GW pipeline",
-      "url": "https://www.pv-magazine.com/2026/12/08/us-solar-capacity-tops-300-gw-as-developers-secure-250-gw-pipeline/",
-      "date": "2026-12-08T15:12:18+00:00",
-      "author": "Brian Publicover",
-      "summary": "US solar installations hit 10.4 GW in the third quarter of 2026, lifting cumulative capacity to 310 GW, while developers secured a 250 GW pipeline of projects eligible for federal tax credits.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "Sonnen USA CEO: German insolvency ‘quite tragic’ but US business is ‘stronger than ever’",
@@ -357,7 +887,7 @@
       "url": "https://www.utilitydive.com/news/dc-circuit-appeals-doe-campbell-coal-plant/876665/",
       "date": "2026-12-08T14:38:58+00:00",
       "author": "Ethan Howland",
-      "summary": "The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep seven power plants from retiring as scheduled.",
+      "summary": "The appeals court’s decision affects the Department of Energy practice of issuing “emergency” orders to keep power plants from retiring as scheduled.",
       "source": "Utility Dive",
       "kind": "news",
       "category": "policy"
@@ -384,7 +914,7 @@
     },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
       "date": "2026-12-08T14:00:00+00:00",
       "author": "",
       "summary": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via…",
@@ -453,16 +983,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Colombia’s 8SOL plans 512 MW agrivoltaic project with battery storage",
-      "url": "https://www.pv-magazine.com/2026/12/08/colombias-8sol-plans-512-mw-agrivoltaic-project-with-battery-storage/",
-      "date": "2026-12-08T13:00:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "8SOL plans to combine a 512 MWp solar plant, a 57.6 MW/228.6 MWh battery system, goat farming and 70 hectares of crops in a $293.5 million project in Colombia.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
       "title": "Pakistan Has Little Choice But to Secure and Restart Reko Diq",
       "url": "https://thediplomat.com/2026/12/pakistan-has-little-choice-but-to-secure-and-restart-reko-diq/",
       "date": "2026-12-08T12:27:00+00:00",
@@ -471,26 +991,6 @@
       "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "Brazil and China extend solar industry cooperation agreement for five years",
-      "url": "https://www.pv-magazine.com/2026/12/08/brazil-and-china-extend-solar-industry-cooperation-agreement-for-five-years/",
-      "date": "2026-12-08T12:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "The Brazilian Photovoltaic Solar Energy Association (Absolar), the China Photovoltaic Industry Association (CPIA) and the China International Economic and Technical Cooperation Center (CIETC) have renewed their cooperation agreement…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "Algeria’s Sonelgaz tenders for 300 MW of battery storage at solar plants",
-      "url": "https://www.pv-magazine.com/2026/12/08/algerias-sonelgaz-tenders-for-300-mw-of-battery-storage-at-solar-plants/",
-      "date": "2026-12-08T12:15:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Algerian state-owned utility Sonelgaz has launched a tender for 300 MW of battery storage at three existing solar plants in El Oued, M’Ghaïer and Biskra, Algeria.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
     },
     {
       "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
@@ -561,46 +1061,6 @@
       "source": "UN News",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "Aiming Higher initiative increases education opportunities for young refugees",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168954",
-      "date": "2026-12-08T12:00:00+00:00",
-      "author": "",
-      "summary": "A new UN-backed initiative aims to remove barriers blocking refugees from attending university or pursuing vocational training.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168952",
-      "date": "2026-12-08T12:00:00+00:00",
-      "author": "",
-      "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Chile to combine solar, batteries, green hydrogen for data center backup",
-      "url": "https://www.pv-magazine.com/2026/12/08/chile-to-combine-solar-batteries-green-hydrogen-for-data-center-backup/",
-      "date": "2026-12-08T11:30:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "German-funded H2Datacenter project will test solar, battery storage, green hydrogen production and fuel cells at a data center in Chile's Los Lagos region, assessing their potential to replace diesel generators and provide backup power.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "Fraunhofer researchers advance PEM electrolyzers towards mass production",
-      "url": "https://www.pv-magazine.com/2026/12/08/fraunhofer-researchers-advance-pem-electrolyzers-towards-mass-production/",
-      "date": "2026-12-08T11:29:36+00:00",
-      "author": "Patrick Jowett",
-      "summary": "Research under Fraunhofer ISE's H2Giga initiative has focused on improving stack manufacturing and accelerating materials testing in proton exchange membrane electrolyzers.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "general"
     },
     {
       "title": "Brazil’s government awards 3GW of battery storage power in first-ever auctions",
@@ -743,46 +1203,6 @@
       "category": "development"
     },
     {
-      "title": "Indonesia’s Surveillance Scandal and the Politics of Intelligence",
-      "url": "https://thediplomat.com/2026/12/indonesias-surveillance-scandal-and-the-politics-of-intelligence/",
-      "date": "2026-12-08T03:55:00+00:00",
-      "author": "Larry Luckey",
-      "summary": "Jakarta has invested heavily in surveillance capabilities dating back to at least 2013, spanning three presidential administrations.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Malaysia Carries Out Second Round of Refugee Deportations to Myanmar",
-      "url": "https://thediplomat.com/2026/12/malaysia-carries-out-second-round-of-refugee-deportations-to-myanmar/",
-      "date": "2026-12-08T03:36:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "The deportation plan has been criticized by civil society groups, who say that the returnees could face arbitrary arrest or conscription into the armed forces.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Can AI Make Economic Policy Better in Southeast Asia?",
-      "url": "https://thediplomat.com/2026/12/can-ai-make-economic-policy-better-in-southeast-asia/",
-      "date": "2026-12-08T00:45:00+00:00",
-      "author": "James Guild",
-      "summary": "AI can perform extraordinary feats in verifiable fields, but it is less clear how it can cope with contested social and political domains.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Senior Officer of Major Myanmar Armed Group Arrested in Thailand",
-      "url": "https://thediplomat.com/2026/12/senior-officer-of-major-myanmar-armed-group-arrested-in-thailand/",
-      "date": "2026-12-08T00:33:00+00:00",
-      "author": "Sebastian Strangio",
-      "summary": "Kyaw Han is a brigadier general in the Arakan Army, which has extended its control over most of Rakhine State in the country’s west.",
-      "source": "The Diplomat",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Israel’s Eisenkot Is Close to Forming a Coalition Government",
       "url": "https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/",
       "date": "2026-12-07T21:42:47+00:00",
@@ -809,16 +1229,6 @@
       "author": "Kenneth Roth",
       "summary": "The diplomat has been the principal apologist for the UAE’s role in atrocities in Sudan.",
       "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The Cost of America’s AI Boom: Land and Labor in the Philippines",
-      "url": "https://thediplomat.com/2026/12/the-cost-of-americas-ai-boom-land-and-labor-in-the-philippines/",
-      "date": "2026-12-07T20:12:00+00:00",
-      "author": "Michael Beltran and Natashya Gutierrez",
-      "summary": "Critics of a massive planned Pax Silica AI hub in Luzon say that it's a “bad deal” for the country.",
-      "source": "The Diplomat",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -883,54 +1293,14 @@
       "category": "nuclear"
     },
     {
-      "title": "The U.S. Is Stuck in the Middle East Indefinitely",
-      "url": "https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/",
-      "date": "2026-12-07T15:41:02+00:00",
-      "author": "Rob Geist Pinfold",
-      "summary": "Washington’s Iran disaster has left it more hopelessly entangled in the region than ever.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "PPL utilities disclose 19% cost increase for Kentucky gas-fired power project",
-      "url": "https://www.utilitydive.com/news/ppl-utilities-disclose-19-cost-increase-for-kentucky-gas-fired-power-proje/876540/",
-      "date": "2026-12-07T14:40:40+00:00",
-      "author": "Ethan Howland",
-      "summary": "LG&E and KU now put the estimated price of a 645-MW, gas-fired unit at $1.68 billion, citing market “volatility” and competition for equipment and contractors. Analysts said the price increase could trigger regulatory scrutiny.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "oilgas"
-    },
-    {
-      "title": "Some Shiites in Lebanon Have Had Enough of Hezbollah",
-      "url": "https://foreignpolicy.com/2026/12/07/lebanon-shiite-hezbollah-israel-iran-war/",
-      "date": "2026-12-07T14:16:51+00:00",
-      "author": "Mariam Seifeddine",
-      "summary": "Its wars with Israel have devastated their communities.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "How Liberal Is the Liberal International Order?",
-      "url": "https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/",
-      "date": "2026-12-07T14:00:31+00:00",
-      "author": "Manjari Chatterjee Miller",
-      "summary": "Countries like India openly critiqued U.S. hypocrisy long before it was in vogue—and proved that only a liberal order could accommodate such debate.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "U.S. energy utilities in crosshairs of Iran-linked hackers",
-      "url": "https://www.utilitydive.com/news/iran-linked-hackers-renew-targeting-of-water-energy-utilities/876574/",
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
       "date": "2026-12-07T14:00:00+00:00",
-      "author": "Eric Geller",
-      "summary": "The group CyberAv3ngers, which experts say was behind earlier attacks on U.S. water utilities, is growing bolder and more destructive as it launches a new campaign targeting the energy sector, Palo Alto Networks said.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "general"
+      "author": "",
+      "summary": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet…",
+      "source": "EIA Today in Energy",
+      "kind": "analysis",
+      "category": "oilgas"
     },
     {
       "title": "China’s influence stack: Narrative infrastructure and the contest for global information power",
@@ -943,62 +1313,12 @@
       "category": "geopolitics"
     },
     {
-      "title": "Turkey, Africa, and the search for mutual benefit",
-      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/turkey-africa-and-the-search-for-mutual-benefit/",
-      "date": "2026-12-07T13:39:02+00:00",
-      "author": "Rama Yade",
-      "summary": "As Africa rises, so to does external interest in doing business with it. Turkish expansion in Africa is accelerating across the security, commercial, and societal sectors - so what's in store for this \"neo-Ottoman\" policy and how will it…",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Utility Ameren Missouri files request for 675MW of BESS and 550MW of solar",
-      "url": "https://www.energy-storage.news/utility-ameren-missouri-files-request-for-675mw-of-bess-and-550mw-of-solar/",
-      "date": "2026-12-07T12:57:58+00:00",
-      "author": "April Bonner",
-      "summary": "Utility Ameren Missouri has filed a request with the Missouri Public Service Commission (MoPSC) to develop four battery energy storage system (BESS) projects and two solar generation projects across the US state.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
       "title": "Disarmament Education as the Antidote: Empowering Youth to Prevent Nuclear Crisis",
       "url": "https://www.ipsnews.net/2026/12/disarmament-education-as-the-antidote-empowering-youth-to-prevent-nuclear-crisis/",
       "date": "2026-12-07T12:06:37+00:00",
       "author": "Oritro Karim",
       "summary": "As the threat of nuclear proliferation intensifies and intersects with growing crises in AI, regional tensions, and climate change, speakers at a UN side event stressed that mobilising youth engagement through disarmament education is…",
       "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168951",
-      "date": "2026-12-07T12:00:00+00:00",
-      "author": "",
-      "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Security Council LIVE: Updates on Iran’s nuclear programme",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168949",
-      "date": "2026-12-07T12:00:00+00:00",
-      "author": "",
-      "summary": "The Security Council heard a briefing on Iran on Monday with the latest updates on monitoring and verifying Tehran’s nuclear programme.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168950",
-      "date": "2026-12-07T12:00:00+00:00",
-      "author": "",
-      "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical…",
-      "source": "UN News",
       "kind": "world",
       "category": "development"
     },
@@ -1021,26 +1341,6 @@
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "For DERMS to succeed, plan for how it fails",
-      "url": "https://www.utilitydive.com/spons/for-derms-to-succeed-plan-for-how-it-fails/875809/",
-      "date": "2026-12-07T10:00:00+00:00",
-      "author": "Chris Warren",
-      "summary": "Grid resilience starts with planning for failure. Discover how DERMS fail-safes protect the grid.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "Speed to plan: how utilities can accelerate planning without losing confidence in the results",
-      "url": "https://www.utilitydive.com/spons/speed-to-plan-how-utilities-can-accelerate-planning-without-losing-confide/875950/",
-      "date": "2026-12-07T10:00:00+00:00",
-      "author": "",
-      "summary": "Speed to power has emerged as shorthand to describe one of the most pressing challenges facing utilities today. How can utilities accelerate planning responsibly?",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "general"
     },
     {
       "title": "The Promise and Peril of Underwater Autonomy",
@@ -1113,16 +1413,6 @@
       "category": "wind"
     },
     {
-      "title": "Cyberattack on LG Energy Solution triggers immediate global production halt",
-      "url": "https://www.energy-storage.news/cyberattack-on-lg-energy-solution-triggers-immediate-global-production-halt/",
-      "date": "2026-12-07T08:29:02+00:00",
-      "author": "Andy Colthorpe",
-      "summary": "LG Energy Solution (LG ES) suspended production activities “at all global manufacturing sites” today, following a cyberattack.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "general"
-    },
-    {
       "title": "African Populations Left Out of Precision Treatments for Parkinson’s Disease",
       "url": "https://www.ipsnews.net/2026/12/african-populations-left-out-of-precision-treatments-for-parkinsons-disease/",
       "date": "2026-12-07T08:04:29+00:00",
@@ -1131,46 +1421,6 @@
       "source": "Inter Press Service",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "To Filibuster Reform or Not to Filibuster Reform",
-      "url": "https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats-congress-history/",
-      "date": "2026-12-07T07:57:17+00:00",
-      "author": "Julian E. Zelizer",
-      "summary": "The process didn’t emerge until the 19th century and has been altered many times since then.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Equitable Geographical Distribution at UN: is it Achievable or Elusive?",
-      "url": "https://www.ipsnews.net/2026/12/equitable-geographical-distribution-at-un-is-it-achievable-or-elusive/",
-      "date": "2026-12-07T07:55:29+00:00",
-      "author": "Peter Faiz",
-      "summary": "After eight decades of striving for equitable geographical distribution, is it time for a paradigm shift? An enduring aspiration In 1947, the General Assembly (GA) adopted resolution 153 (II), reaffirming the importance of recruiting…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "PARAGUAY: ‘People Want the Stolen Money Returned’",
-      "url": "https://www.ipsnews.net/2026/12/paraguay-people-want-the-stolen-money-returned/",
-      "date": "2026-12-07T07:31:00+00:00",
-      "author": "CIVICUS",
-      "summary": "CIVICUS discusses the collapse of Ueno Bank and the removal from office of Paraguay’s President Santiago Peña with Marta Ferrara, executive director of Semillas para la Democracia (Seeds for democracy), María Irene Rodríguez, its deputy…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Energy Vault, NHOA progress NEM-connected large-scale BESS projects in Australia",
-      "url": "https://www.energy-storage.news/energy-vault-nhoa-progress-nem-connected-large-scale-bess-projects-in-australia/",
-      "date": "2026-12-07T06:54:50+00:00",
-      "author": "Andy Colthorpe",
-      "summary": "Global battery storage system integrators Energy Vault and NHOA Energy have celebrated progress at their respective project sites in Australia.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage"
     },
     {
       "title": "The Eisenkot Doctrine",
@@ -1183,16 +1433,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "[Podcast] The Grid Resilience Exchange: Conversations on Utilities’ Challenges Today",
-      "url": "https://www.utilitydive.com/spons/podcast-the-grid-resilience-exchange-conversations-on-utilities-challen/825650/",
-      "date": "2026-12-06T11:10:41+00:00",
-      "author": "Utility Dive's studioID",
-      "summary": "This podcast explores practical strategies for building a more resilient, flexible, and future-ready electric grid amid today's evolving utility challenges.",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
       "title": "‘No one feels safe’: doctors at one of Gaza’s last hospitals speak out after deadly attack",
       "url": "https://www.theguardian.com/global-development/2026/dec/06/gaza-israel-missile-airstrike-nasser-hospital-doctors",
       "date": "2026-12-06T06:00:47+00:00",
@@ -1201,16 +1441,6 @@
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "Russia Cites Fake Phone Call to Nix European Role in Peace Talks",
-      "url": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/",
-      "date": "2026-12-04T22:24:32+00:00",
-      "author": "Alexandra Sharp",
-      "summary": "Experts believe a conversation between Burnham and Macron was likely fabricated.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "Bridges, Blockades, and (Political) Banishment",
@@ -1233,36 +1463,6 @@
       "category": "policy"
     },
     {
-      "title": "After Assisi, a Call to Turn Interfaith Dialogue Into Action",
-      "url": "https://www.ipsnews.net/2026/12/after-assisi-a-call-to-turn-interfaith-dialogue-into-action/",
-      "date": "2026-12-04T17:26:05+00:00",
-      "author": "Katsuhiro Asagiri",
-      "summary": "In an INPS Japan interview, Italian Soka Gakkai President Alberto Aprea describes how Buddhist humanism, nuclear-disarmament education and youth-led cooperation can carry a peace appeal beyond the conference hall.",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "‘I Miss Having a Life of My Own’: An Afghan Woman Under Taliban Rule",
-      "url": "https://www.ipsnews.net/2026/12/i-miss-having-a-life-of-my-own-an-afghan-woman-under-taliban-rule/",
-      "date": "2026-12-04T16:47:31+00:00",
-      "author": "External Source",
-      "summary": "The author is an Afghanistan-based female journalist, trained with Finnish support before the Taliban take-over. Her identity is withheld for security reasons",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Trump signs BAAJA into law: BESS, renewables, oil, and gas industries all claim victory",
-      "url": "https://www.energy-storage.news/trump-signs-baaja-into-law-bess-renewables-oil-and-gas-industries-all-claim-victory/",
-      "date": "2026-12-04T16:01:05+00:00",
-      "author": "April Bonner",
-      "summary": "US President Donald Trump has signed the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) into law.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "oilgas"
-    },
-    {
       "title": "Yemen catastrophe warnings, Israel’s UNRWA hitlist, and unrest in Papua: The Cheat Sheet",
       "url": "https://www.thenewhumanitarian.org/news/2026/12/04/yemen-catastrophe-warnings-israel-unrwa-hitlist-unrest-papua-cheat-sheet",
       "date": "2026-12-04T15:46:36+00:00",
@@ -1283,52 +1483,12 @@
       "category": "ev"
     },
     {
-      "title": "Tariffs, FEOC and interconnection delays compound for US BESS developers, says OCI Energy president",
-      "url": "https://www.energy-storage.news/tariffs-feoc-and-interconnection-delays-compound-for-us-bess-developers-says-oci-energy-president/",
-      "date": "2026-12-04T14:02:22+00:00",
-      "author": "April Bonner",
-      "summary": "Energy-Storage.news Premium hears from Sabah Bayatli, president of OCI Energy, at RE+ 2026, on interconnection delays, tax credits, and data centres.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "‘Multi-day’ energy storage startup Noon Energy deploys first commercial-scale ESS in California pilot",
-      "url": "https://www.energy-storage.news/multi-day-energy-storage-startup-noon-energy-deploys-first-commercial-scale-ess-in-california-pilot/",
-      "date": "2026-12-04T13:57:49+00:00",
-      "author": "April Bonner",
-      "summary": "US long-duration energy storage (LDES) startup Noon Energy has deployed its first commercial-scale energy storage system (ESS) as part of a pilot project in East Palo Alto, California, US.",
-      "source": "Energy-Storage.news",
-      "kind": "news",
-      "category": "storage"
-    },
-    {
-      "title": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
-      "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
-      "date": "2026-12-04T13:32:04+00:00",
-      "author": "Robert Walton",
-      "summary": "The approval requires Meta to pay for all costs associated with the plant. It’s slated to begin operation as an islanded generation resource in 2027, but it could connect to the grid later. Regulators called on state lawmakers to address…",
-      "source": "Utility Dive",
-      "kind": "news",
-      "category": "oilgas"
-    },
-    {
       "title": "Beyond a joke: when Caribbean neighbours lack the ‘testicular fortitude’ to stand up to the US | Kenneth Mohammed",
       "url": "https://www.theguardian.com/global-development/2026/dec/04/caribbean-trinidad-and-tobago-us-cuba-embargo",
       "date": "2026-12-04T12:00:53+00:00",
       "author": "Kenneth Mohammed",
       "summary": "The region should be banding together, yet Trinidad and Tobago supported the US’s inhumane embargo on Cuba in a UN vote, while other countries abstained Caribbean people are among the friendliest, most generous in the world, especially…",
       "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "UNITED NATIONS: ‘A Woman Candidate Who Serves as a Proxy for an Oppressive State Will Inevitably Undermine Women’s Rights’",
-      "url": "https://www.ipsnews.net/2026/12/united-nations-a-woman-candidate-who-serves-as-a-proxy-for-an-oppressive-state-will-inevitably-undermine-womens-rights/",
-      "date": "2026-12-04T11:57:37+00:00",
-      "author": "CIVICUS",
-      "summary": "CIVICUS discusses Lana Nusseibeh’s bid to become United Nations (UN) Secretary-General with Hala Al-Karib, a Sudanese women’s rights activist and regional director of the Strategic Initiative for Women in the Horn of Africa, a regional…",
-      "source": "Inter Press Service",
       "kind": "world",
       "category": "development"
     },
@@ -1361,16 +1521,6 @@
       "source": "Foreign Affairs",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "Survivors, Experts Call for Inclusive, Community-Centered Nuclear Justice at UN Forum",
-      "url": "https://www.ipsnews.net/2026/12/survivors-experts-call-for-inclusive-community-centered-nuclear-justice-at-un-forum/",
-      "date": "2026-12-04T08:52:49+00:00",
-      "author": "Oritro Karim",
-      "summary": "“For years, I’ve listened to stories of survivors around the world of nuclear weapons use, testing, and production. Our cultures and histories differ, but I hear the same heartbreaking themes: disease, too many dead, secrecy, denial, and…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
     },
     {
       "title": "The Missing Evidence Behind Hegseth’s War College Reforms",
@@ -1423,16 +1573,6 @@
       "category": "solar"
     },
     {
-      "title": "Why are California regulators rubber-stamping utility rate hikes?",
-      "url": "https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes",
-      "date": "2026-12-03T18:00:00+00:00",
-      "author": "Jeff St. John",
-      "summary": "Welcome to this week’s California Wire. I hope you all had a pleasant Thanksgiving. Now it’s time to return to a less pleasant, but unavoidable, topic: California’s ongoing electricity crisis. Gov.-elect Xavier Becerra has pledged to…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "policy"
-    },
-    {
       "title": "Money, Machines, and Malice: The AI Race Against Ourselves",
       "url": "https://warontherocks.com/money-machines-and-malice-the-ai-race-against-ourselves/",
       "date": "2026-12-03T15:11:23+00:00",
@@ -1483,16 +1623,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Washington will push homeowners to install heat pumps when ACs break",
-      "url": "https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break",
-      "date": "2026-12-03T09:00:00+00:00",
-      "author": "Alison F. Takemura",
-      "summary": "Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state building council greenlit a landmark provision that will encourage homeowners to…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "general"
-    },
-    {
       "title": "How to Slow the AI Race",
       "url": "https://www.foreignaffairs.com/united-states/how-slow-ai-race",
       "date": "2026-12-03T09:00:00+00:00",
@@ -1511,26 +1641,6 @@
       "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "In rare reversal, Idaho county overturns ban on clean energy",
-      "url": "https://www.canarymedia.com/articles/clean-energy/idaho-county-overturns-clean-energy-ban",
-      "date": "2026-12-02T22:00:00+00:00",
-      "author": "Julia Tilton",
-      "summary": "A trio of Republican commissioners voted unanimously to overturn a nearly three-year-old ban on utility-scale renewables in rural Bannock County, Idaho, marking a rare example of a community opening up to clean power after shunning it. The…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "general"
-    },
-    {
-      "title": "Transmission lines are the big winner of new permitting reform bill",
-      "url": "https://www.canarymedia.com/articles/transmission/transmission-lines-winner-permitting-reform-bill",
-      "date": "2026-12-02T21:00:00+00:00",
-      "author": "Jeff St. John",
-      "summary": "The massive energy permitting reform bill passed by Congress on Tuesday has driven a wedge between traditional allies in the environmental and clean energy fields. But both sides agree that a lack of high-voltage power lines is the chief…",
-      "source": "Canary Media",
-      "kind": "analysis",
-      "category": "policy"
     },
     {
       "title": "What Are the Real Risks of a Dirty Bomb Attack?",
@@ -1583,16 +1693,6 @@
       "category": "development"
     },
     {
-      "title": "How to Phase Out Chinese Information Technology Infrastructure Without Stalling American AI",
-      "url": "https://warontherocks.com/cogs-of-war/how-to-phase-out-chinese-information-technology-infrastructure-without-stalling-american-ai/",
-      "date": "2026-12-02T09:00:24+00:00",
-      "author": "Matt Brazil",
-      "summary": "In August, Reuters revealed that the Federal Communications Commission was preparing restrictions on new Chinese optical transceivers. Subsequent reporting in November alleged that Microsoft and other tech companies were pressuring the…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "How the Cartels Are Infiltrating Africa",
       "url": "https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa",
       "date": "2026-12-02T09:00:00+00:00",
@@ -1609,26 +1709,6 @@
       "author": "Jeremy Shapiro",
       "summary": "A new security architecture for after the Ukraine war.",
       "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "After American Primacy",
-      "url": "https://www.foreignaffairs.com/united-states/after-american-primacy",
-      "date": "2026-12-02T09:00:00+00:00",
-      "author": "Ben Rhodes",
-      "summary": "For a decade, Democrats have struggled to forge a coherent foreign policy. Instead, the unifying force for the party’s foreign policy apparatus has been opposition to President Donald Trump. As American power was marshaled to serve the…",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Jensen Huang Just Testified on the Hill: Here’s the Map of the Nvidia Scandal",
-      "url": "https://warontherocks.com/cogs-of-war/mapping-the-nvidia-scandal/",
-      "date": "2026-12-02T08:30:21+00:00",
-      "author": "Cogs of War Staff",
-      "summary": "A growing smuggling and intelligence controversy has engulfed American politics and industry.On Oct. 29, the New York Times reported allegations of a romantic affair between Jensen Huang, the co-founder and chief executive officer of…",
-      "source": "War on the Rocks",
       "kind": "world",
       "category": "geopolitics"
     },
@@ -1663,42 +1743,12 @@
       "category": "general"
     },
     {
-      "title": "‘All the pieces came together’: how Uruguay came to lead Latin America’s electric car boom",
-      "url": "https://www.theguardian.com/global-development/2026/dec/01/uruguay-green-energy-ev-car-boom-industry-latin-america",
-      "date": "2026-12-01T13:00:01+00:00",
-      "author": "Federica Bordaberry in Montevideo",
-      "summary": "Even with a struggling economy and no auto industry, seven in 10 new cars in the country are electric. Green energy policies, tax breaks and a global oil shock made the sums add up Every week, Juan Pablo Gagliardi, 41, has to search for a…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "“Malaysian jail is hell”: Death and neglect in immigration detention",
       "url": "https://www.thenewhumanitarian.org/investigations/2026/12/01/malaysian-jail-hell-death-and-neglect-immigration-detention",
       "date": "2026-12-01T12:33:39+00:00",
       "author": "Alex Howlett",
       "summary": "As Malaysia cracks down on migrants, former detainees recall medical neglect and abuse inside a detention system where hundreds have died.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "An historic moment of justice for Rohingya – and the people who helped make it happen",
-      "url": "https://www.theguardian.com/uk-news/2026/nov/25/a-historic-moment-of-justice-for-rohingya-and-the-people-who-helped-make-it-happen",
-      "date": "2026-12-01T12:08:26+00:00",
-      "author": "Kaamil Ahmed",
-      "summary": "In this week’s newsletter: a groundbreaking ruling on genocide; the return of measles; and how new drone superpowers are raining death from above As he walked out of the courtroom in the international court of justice last week, a Rohingya…",
-      "source": "The Guardian: Global development",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "How the west’s ‘anti-gender’ movement was able to take hold in Africa",
-      "url": "https://www.theguardian.com/global-development/ng-interactive/2026/dec/01/how-the-wests-anti-gender-movement-was-able-to-take-hold-in-africa",
-      "date": "2026-12-01T11:00:50+00:00",
-      "author": "Harriet Barber",
-      "summary": "Christian campaigners from the US and Europe have spent decades nurturing networks to suppress reproductive and gay rights across the continent For years, African feminists and LGBTQ+ activists have warned that hard-won gains in gender…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
     },
@@ -1711,16 +1761,6 @@
       "source": "The New Humanitarian",
       "kind": "world",
       "category": "development"
-    },
-    {
-      "title": "Iran’s Dispensable Leaders",
-      "url": "https://www.foreignaffairs.com/iran/irans-dispensable-leaders",
-      "date": "2026-12-01T09:00:00+00:00",
-      "author": "Ariane M. Tabatabai, Madison Rinder",
-      "summary": "Killing regime elites won’t kill the regime.",
-      "source": "Foreign Affairs",
-      "kind": "world",
-      "category": "geopolitics"
     },
     {
       "title": "🌎 Thanksgiving leftovers #323",
@@ -1751,16 +1791,6 @@
       "source": "EIA Today in Energy",
       "kind": "analysis",
       "category": "oilgas"
-    },
-    {
-      "title": "Strangled by US oil embargo, Cuba spirals into full-blown hunger",
-      "url": "https://www.thenewhumanitarian.org/news-feature/2026/11/30/strangled-us-oil-embargo-cuba-spirals-full-blown-hunger",
-      "date": "2026-11-30T12:31:28+00:00",
-      "author": "Daniella Fernández",
-      "summary": "Nearly a year after President Donald Trump cut off Havana’s fuel lifeline, blackouts and soaring inflation are leaving millions without enough to eat.",
-      "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
     },
     {
       "title": "‘Sinking’ African megacities will expose seven million people to flooding by 2050",
@@ -1893,16 +1923,6 @@
       "category": "general"
     },
     {
-      "title": "Revealed: Russia, Saudi Arabia and Australia are largest CO2 exporters of all time",
-      "url": "https://www.carbonbrief.org/revealed-russia-saudi-arabia-and-australia-are-largest-co2-exporters-of-all-time",
-      "date": "2026-11-17T05:00:00+00:00",
-      "author": "Simon Evans",
-      "summary": "Russia, Saudi Arabia and COP31 co-president Australia are the largest exporters of carbon dioxide (CO2) emissions in history, reveals Carbon…",
-      "source": "Carbon Brief",
-      "kind": "analysis",
-      "category": "policy"
-    },
-    {
       "title": "🌎 BAAJA blast off #322",
       "url": "https://www.ctvc.co/baaja-blast-off-322/",
       "date": "2026-11-16T15:57:23+00:00",
@@ -1913,16 +1933,6 @@
       "category": "storage"
     },
     {
-      "title": "Hydropower generation in the Southwest fell to record lows this summer",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
-      "date": "2026-11-13T14:00:00+00:00",
-      "author": "",
-      "summary": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and…",
-      "source": "EIA Today in Energy",
-      "kind": "analysis",
-      "category": "general"
-    },
-    {
       "title": "A Conversation With Former Secretary of Veterans Affairs David Shulkin",
       "url": "https://cfrontherecord.podbean.com/e/a-conversation-with-former-secretary-of-veterans-affairs-david-shulkin/",
       "date": "2026-11-13T10:00:00+00:00",
@@ -1931,16 +1941,6 @@
       "source": "Council on Foreign Relations",
       "kind": "world",
       "category": "geopolitics"
-    },
-    {
-      "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
-      "date": "2026-11-12T14:00:00+00:00",
-      "author": "",
-      "summary": "After decades of decline, crude oil production in Alaska is growing, driven by two projects on Alaska's North Slope. In our latest Short-Term Energy Outlook, we expect a 23,000 barrels per day (b/d) (6%) increase in 2026, followed by a…",
-      "source": "EIA Today in Energy",
-      "kind": "analysis",
-      "category": "oilgas"
     },
     {
       "title": "🌎🏛️ Webinar: Breaking down the midterms",
