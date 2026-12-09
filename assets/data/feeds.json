@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T18:38:41+00:00",
+  "fetchedAt": "2026-12-09T05:51:48+00:00",
   "sources": [
     {
       "name": "Utility Dive",
@@ -122,6 +122,116 @@
     }
   ],
   "items": [
+    {
+      "title": "Puerto Rico’s PV capacity tops 1.82 GW",
+      "url": "https://www.pv-magazine.com/2026/12/09/puerto-rico-to-see-increased-demand-for-on-site-solar-and-storage-in-2027/",
+      "date": "2026-12-09T05:30:57+00:00",
+      "author": "Ryan Kennedy",
+      "summary": "High electricity prices and uncertainty over which entity will operate Puerto Rico’s distribution grid a year from now will increase demand for on-site solar and storage, the leader of Puerto Rico’s solar trade group predicts.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "How AI turns utility-scale solar drone imagery into field action",
+      "url": "https://www.pv-magazine.com/2026/12/09/how-ai-turns-utility-scale-solar-drone-imagery-into-field-action/",
+      "date": "2026-12-09T05:27:49+00:00",
+      "author": "Ryan Kennedy",
+      "summary": "Buzz Solutions focuses on managing the vast expansion of data from proliferating sensors.",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Afghan women cannot be seen, heard or even named | Zahra Nader",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/afghanistan-taliban-women-names-erased-public-medical",
+      "date": "2026-12-09T05:00:03+00:00",
+      "author": "Zahra Nader",
+      "summary": "Officials apply Taliban policies how they wish and our reports show not using women’s names is the next step from banning their faces and voices in public Each new headline from Afghanistan seems to mark another boundary imposed on women…",
+      "source": "The Guardian: Global development",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Manufacturing: Framing an industry need",
+      "url": "https://www.pv-magazine.com/2026/12/09/manufacturing-framing-an-industry-need/",
+      "date": "2026-12-09T05:00:00+00:00",
+      "author": "wpengine",
+      "summary": "After announcing our 2026 pv magazine Award winners on Friday, we're taking a closer look at the winners and runners up in each category. Today the manufacturing category is up. Keep an eye out for the other categories being shared this…",
+      "source": "pv magazine",
+      "kind": "news",
+      "category": "solar"
+    },
+    {
+      "title": "Jensen Huang’s Geopolitical Ignorance Is Implausible",
+      "url": "https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/",
+      "date": "2026-12-08T22:36:34+00:00",
+      "author": "James Palmer",
+      "summary": "The beleaguered Nvidia CEO has done extensive business in Taiwan, where his scandal may have yet to fully sink in.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The AfD Takes Power",
+      "url": "https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/",
+      "date": "2026-12-08T21:48:26+00:00",
+      "author": "Alexandra Sharp",
+      "summary": "In Saxony-Anhalt, the far-right party has broken Germany’s firewall.",
+      "source": "Foreign Policy",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Atlantic Council launches bipartisan task force to develop a new framework for global security and prosperity",
+      "url": "https://www.atlanticcouncil.org/news/press-releases/atlantic-council-launches-bipartisan-task-force-to-develop-a-new-framework-for-global-security-and-prosperity/",
+      "date": "2026-12-08T21:23:37+00:00",
+      "author": "tcoderre",
+      "summary": "Senior leaders across government, industry, and academia will produce a nonpartisan framework reflecting current international realities that, with active US leadership, can help ensure security and prosperity for the United States, its…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "The German far right is no US ally. It says so itself.",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/the-german-far-right-is-no-us-ally-it-says-so-itself/",
+      "date": "2026-12-08T20:37:41+00:00",
+      "author": "Jörn Fleck, James Batchik, and Ian Hoerr",
+      "summary": "The far-right Alternative for Germany (AfD) has cultivated close ties with the Trump administration. But its foreign policy agenda stands at odds with Washington’s strategic interests.",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Human Rights Day 2026",
+      "url": "https://www.ipsnews.net/2026/12/human-rights-day-2026/",
+      "date": "2026-12-08T19:46:28+00:00",
+      "author": "External Source",
+      "summary": "On December 10th, 1948, the United Nations adopted a landmark declaration. Thirty articles establishing a fundamental principle: every human being is entitled to dignity, freedom and equality. Seventy-eight years later, the Universal…",
+      "source": "Inter Press Service",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Drones Are Only One Tool in the Cartel’s Expanding Lethal Arsenal",
+      "url": "https://warontherocks.com/drones-are-only-one-tool-in-the-cartels-expanding-lethal-arsenal/",
+      "date": "2026-12-08T19:45:51+00:00",
+      "author": "Henry Ziemer",
+      "summary": "In 2025, Henry Ziemer wrote “The Future of Criminal Drone Use in Latin America,” where he argued the dangers of criminal groups in Latin America innovating their drone tactics so quickly. A year later, we asked him to revisit his…",
+      "source": "War on the Rocks",
+      "kind": "world",
+      "category": "geopolitics"
+    },
+    {
+      "title": "Ukraine’s new army chief helps stem the tide of Russia’s invasion",
+      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-new-army-chief-helps-stem-the-tide-of-russias-invasion/",
+      "date": "2026-12-08T18:55:50+00:00",
+      "author": "Mykola Bielieskov",
+      "summary": "Since his appointment in July 2026, Ukraine’s new Commander-in-Chief Mykhailo Drapatyi has helped Ukraine stem the tide of Russia's invasion by sidelining the old guard and empowering a new generation of commanders, writes Mykola…",
+      "source": "Atlantic Council",
+      "kind": "world",
+      "category": "geopolitics"
+    },
     {
       "title": "Advancing US-Taiwan emerging technology partnerships in Latin America",
       "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/advancing-us-taiwan-emerging-technology-partnerships-in-latin-america/",
@@ -383,6 +493,26 @@
       "category": "storage"
     },
     {
+      "title": "Somalia: Children’s lives on the line as humanitarian funding plummets, UN warns",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168963",
+      "date": "2026-12-08T12:00:00+00:00",
+      "author": "",
+      "summary": "Somalia is back in the top10 humanitarian appeals for 2027 as civilians face the “absolutely catastrophic consequences of funding cuts to the response,” Gemma Connel of the UN's Office for the Coordination of Humanitarian Affairs (OCHA)…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
+      "title": "Gender-based violence surges across crises worldwide as UN agency launches critical aid appeal",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168962",
+      "date": "2026-12-08T12:00:00+00:00",
+      "author": "",
+      "summary": "In Sudan, where years of civil war have displaced millions, women and girls face particularly harrowing threats: many are raped or abused while fleeing, only to find themselves in overcrowded displacement camps where violence and…",
+      "source": "UN News",
+      "kind": "world",
+      "category": "development"
+    },
+    {
       "title": "Nearly 4 million Syrians return home two years after political transition",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
       "date": "2026-12-08T12:00:00+00:00",
@@ -503,26 +633,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "Australia’s rooftop solar installations hit record 3.47 GW through November",
-      "url": "https://www.pv-magazine.com/2026/12/08/australias-rooftop-solar-installations-hit-record-3-47-gw-through-november/",
-      "date": "2026-12-08T10:45:00+00:00",
-      "author": "Brian Publicover",
-      "summary": "Australia registered 3.47 GW of new small-scale solar capacity in the first 11 months of 2026, 39% more than at the same point in 2025, while home battery installations also recorded their strongest month since April.",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
-      "title": "What it takes to build bankable solar-plus-storage projects in Europe",
-      "url": "https://www.pv-magazine.com/2026/12/08/what-it-takes-to-build-bankable-solar-plus-storage-projects-in-europe/",
-      "date": "2026-12-08T10:30:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Experts speaking at pv magazine Week Europe 2026 highlighted the growing importance of co-located solar and storage projects in European electricity markets. Grid connection constraints, contractual complexity, technical design choices and…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
-    },
-    {
       "title": "Finland’s Merus Power raises revenue guidance; 100MW BESS deal ‘further strengthens outlook’",
       "url": "https://www.energy-storage.news/finlands-merus-power-raises-revenue-guidance-100mw-bess-deal-further-strengthens-outlook/",
       "date": "2026-12-08T10:14:35+00:00",
@@ -541,16 +651,6 @@
       "source": "Energy-Storage.news",
       "kind": "news",
       "category": "policy"
-    },
-    {
-      "title": "The reliability challenge of solar’s ‘terawatt toddlers’",
-      "url": "https://www.pv-magazine.com/2026/12/08/the-reliability-challenge-of-solars-terawatt-toddlers/",
-      "date": "2026-12-08T10:05:00+00:00",
-      "author": "Emiliano Bellini",
-      "summary": "Experts speaking at pv magazine Week Europe 2026 explained that rapid technological innovation, larger module formats, thinner glass and persistent cost pressures are creating new challenges for PV quality and reliability. Hidden bypass…",
-      "source": "pv magazine",
-      "kind": "news",
-      "category": "solar"
     },
     {
       "title": "India’s Great Trade Pivot",
@@ -903,26 +1003,6 @@
       "category": "development"
     },
     {
-      "title": "Live: Myanmar crisis in the spotlight",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168947",
-      "date": "2026-12-07T12:00:00+00:00",
-      "author": "",
-      "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on…",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Lebanon: Two years after conflict, return is not recovery for displaced families",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1168946",
-      "date": "2026-12-07T12:00:00+00:00",
-      "author": "",
-      "summary": "Despite the massive destruction of war all around them, schoolchildren in the southern Lebanon village of Zawtar al-Gharbiyeh are eager to catch up on all the lessons they have missed, because of the Hezbollah-Israel conflict.",
-      "source": "UN News",
-      "kind": "world",
-      "category": "development"
-    },
-    {
       "title": "The illusion of consent: Why storytelling in crises often fails the vulnerable",
       "url": "https://www.thenewhumanitarian.org/news-feature/2026/12/07/illusion-consent-why-storytelling-crises-often-fails-vulnerable",
       "date": "2026-12-07T11:03:44+00:00",
@@ -1093,26 +1173,6 @@
       "category": "storage"
     },
     {
-      "title": "As Putin tries to freeze Ukraine, Russians also face winter woes",
-      "url": "https://www.atlanticcouncil.org/blogs/ukrainealert/as-putin-tries-to-freeze-ukraine-russians-also-face-winter-woes/",
-      "date": "2026-12-07T01:16:24+00:00",
-      "author": "Maksym Beznosiuk, William James Dixon",
-      "summary": "For the first time since the start of the full-scale invasion, Kyiv's growing capacity to strike back means this year’s winter bombing campaign will no longer be a one-sided tale of Russian strikes and Ukrainian endurance, write Maksym…",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "Eisenkot is on the verge of becoming Israel’s next prime minister. Now what?",
-      "url": "https://www.atlanticcouncil.org/content-series/fastthinking/eisenkot-is-on-the-verge-of-becoming-israels-next-prime-minister-now-what/",
-      "date": "2026-12-07T00:33:49+00:00",
-      "author": "Atlantic Council",
-      "summary": "Ahead of the expected Knesset vote later this week, we asked our experts what an Eisenkot government could mean for Israel, the Middle East, and US-Israeli relations",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "The Eisenkot Doctrine",
       "url": "https://www.foreignaffairs.com/israel/eisenkot-doctrine",
       "date": "2026-12-06T20:30:00+00:00",
@@ -1143,41 +1203,11 @@
       "category": "development"
     },
     {
-      "title": "Braw in Tagesspiegel on undersea hybrid war",
-      "url": "https://www.atlanticcouncil.org/uncategorized/braw-in-tagesspiegel-on-undersea-hybrid-war/",
-      "date": "2026-12-05T14:58:51+00:00",
-      "author": "Elisabeth Braw",
-      "summary": "On December 5, Elisabeth Braw was interviewed by Tagesspiegel to discuss the importance of protecting critical undersea infrastructure.",
-      "source": "Atlantic Council",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Russia Cites Fake Phone Call to Nix European Role in Peace Talks",
       "url": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/",
       "date": "2026-12-04T22:24:32+00:00",
       "author": "Alexandra Sharp",
       "summary": "Experts believe a conversation between Burnham and Macron was likely fabricated.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "A ‘Black Mirror’-Inspired Book for the Age of Runaway AI",
-      "url": "https://foreignpolicy.com/2026/12/04/international-fiction-releases-zachary-mason-fabrications-tamer-nafar-3gs/",
-      "date": "2026-12-04T20:21:34+00:00",
-      "author": "Chloe Hadavas and Allison Meakem",
-      "summary": "Plus, an “imaginary memoir” by the godfather of Arabic hip-hop.",
-      "source": "Foreign Policy",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
-      "title": "The Paradox of India’s Turn Toward Europe",
-      "url": "https://foreignpolicy.com/2026/12/04/raja-mohan-book-india-pivots-to-europe-modi-russia-ukraine-war-strategy-geopolitics-middle-powers/",
-      "date": "2026-12-04T20:00:49+00:00",
-      "author": "C. Raja Mohan",
-      "summary": "A war that still divides New Delhi and the West has helped reshape their partnership.",
       "source": "Foreign Policy",
       "kind": "world",
       "category": "geopolitics"
@@ -1361,16 +1391,6 @@
       "source": "Canary Media",
       "kind": "analysis",
       "category": "storage"
-    },
-    {
-      "title": "The UN Global Tax Treaty, Explained",
-      "url": "https://www.ipsnews.net/2026/12/the-un-global-tax-treaty-explained/",
-      "date": "2026-12-04T07:57:25+00:00",
-      "author": "Aishwarya Bajpai",
-      "summary": "The UN Framework Convention on International Tax Cooperation (UNFCITC) is an attempt to build a new global architecture for taxation, giving developing countries a greater say over how multinationals, wealthy individuals and cross-border…",
-      "source": "Inter Press Service",
-      "kind": "world",
-      "category": "development"
     },
     {
       "title": "‘Deeply emotional’ day as Naga lay their repatriated ancestors’ remains to rest",
@@ -1613,16 +1633,6 @@
       "category": "geopolitics"
     },
     {
-      "title": "The Cyber Conflict We See and the One We Miss",
-      "url": "https://warontherocks.com/the-cyber-conflict-we-see-and-the-one-we-miss/",
-      "date": "2026-12-02T08:30:17+00:00",
-      "author": "Nadiya Kostyuk",
-      "summary": "On Aug. 26, 2026, freezers at a U.S. Army base in Arizona suddenly switched into defrost mode for no apparent reason. The same day, a naval station in Newport, Rhode Island, reported unusual problems with its refrigerator systems. This was…",
-      "source": "War on the Rocks",
-      "kind": "world",
-      "category": "geopolitics"
-    },
-    {
       "title": "Women behind the lens: ‘It shows what it means to be young in Nigeria, striving despite the odds’",
       "url": "https://www.theguardian.com/global-development/2026/dec/02/women-behind-the-lens-nyancho-nwanri-nigeria-ballet-dancers-grace-youth-striving",
       "date": "2026-12-02T06:00:23+00:00",
@@ -1699,16 +1709,6 @@
       "author": "",
       "summary": "War inflicts an environmental and human toll that stretches far beyond the battlefield, and lingers long after the fighting ends.",
       "source": "The New Humanitarian",
-      "kind": "world",
-      "category": "development"
-    },
-    {
-      "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights group",
-      "url": "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide",
-      "date": "2026-12-01T09:00:18+00:00",
-      "author": "Kaamil Ahmed and Quique Kierszenbaum",
-      "summary": "Education reduced to informal lessons in tents exposed to unexploded bombs, missiles, military attacks and disease, with 327 children killed during ‘ceasefire’, says B’Tselem Israel’s demolition of schools, killing of teachers and…",
-      "source": "The Guardian: Global development",
       "kind": "world",
       "category": "development"
     },
