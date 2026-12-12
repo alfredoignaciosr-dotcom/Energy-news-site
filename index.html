@@ -9,14 +9,14 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css?v=202611180518">
+  <link rel="stylesheet" href="assets/css/styles.css?v=202612121428">
   <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body data-page="home">
 <a class="skip" href="#main">Skip to content</a>
 <main id="main">
 
-  <section class="section podcast-top" aria-label="Podcasts">
+  <section class="section podcast-top" data-tab="podcasts" data-tab-label="Podcasts">
     <div class="wrap">
       <div class="podcast-band">
         <div>
@@ -29,9 +29,9 @@
     </div>
   </section>
 
-  <section class="wrap hero" id="hero" aria-label="Top stories"><p class="empty">Loading the latest stories…</p></section>
+  <section class="wrap hero" id="hero" data-tab="top" data-tab-label="Top stories"><p class="empty">Loading the latest stories…</p></section>
 
-  <section class="section">
+  <section class="section" data-tab="latest" data-tab-label="News &amp; analysis">
     <div class="wrap split">
       <div>
         <div class="section-head"><h2>Latest news</h2><a href="news.html?type=news">All news →</a></div>
@@ -46,7 +46,7 @@
   </section>
 
 
-  <section class="section">
+  <section class="section" data-tab="world" data-tab-label="World">
     <div class="wrap split split-even">
       <div>
         <div class="section-head"><h2>Geopolitics</h2><a href="world.html?cat=geopolitics">More →</a></div>
@@ -59,14 +59,14 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section" data-tab="topics" data-tab-label="Topics">
     <div class="wrap">
       <div class="section-head"><h2>Browse by topic</h2></div>
       <div class="topics" id="topics"></div>
     </div>
   </section>
 </main>
-<script src="assets/js/data.js?v=202611180518"></script>
-<script src="assets/js/app.js?v=202611180518"></script>
+<script src="assets/js/data.js?v=202612121428"></script>
+<script src="assets/js/app.js?v=202612121428"></script>
 </body>
 </html>

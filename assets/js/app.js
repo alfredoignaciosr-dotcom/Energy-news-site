@@ -384,8 +384,63 @@
   window.addEventListener("pageshow", applyReadMarkers);
   new MutationObserver(() => applyReadMarkers()).observe(document.body, { childList: true, subtree: true });
 
+  /* ---------- tabs: sections marked data-tab become a tab bar ---------- */
+  function setupTabs() {
+    const panels = [...document.querySelectorAll("[data-tab]")];
+    if (panels.length < 2) return;
+    const ids = panels.map((p) => p.dataset.tab);
+    const bar = document.createElement("nav");
+    bar.className = "tabbar";
+    bar.setAttribute("aria-label", "Sections");
+    bar.innerHTML = `<div class="wrap tabs" role="tablist">${panels.map((p) =>
+      `<button role="tab" id="tab-${p.dataset.tab}" aria-controls="panel-${p.dataset.tab}" data-target="${p.dataset.tab}">${p.dataset.tabLabel}</button>`).join("")}</div>`;
+    panels[0].before(bar);
+    panels.forEach((p) => {
+      p.setAttribute("role", "tabpanel");
+      p.setAttribute("aria-labelledby", `tab-${p.dataset.tab}`);
+      if (!p.id) p.id = `panel-${p.dataset.tab}`;
+      else bar.querySelector(`[data-target="${p.dataset.tab}"]`).setAttribute("aria-controls", p.id);
+    });
+    const show = (id, focus) => {
+      if (!ids.includes(id)) id = ids[0];
+      panels.forEach((p) => (p.hidden = p.dataset.tab !== id));
+      bar.querySelectorAll("[role=tab]").forEach((b) => {
+        const on = b.dataset.target === id;
+        b.setAttribute("aria-selected", String(on));
+        b.tabIndex = on ? 0 : -1;
+        if (on) {
+          if (focus) b.focus();
+          b.scrollIntoView({ block: "nearest", inline: "nearest" });
+        }
+      });
+      // Keep the tab bar in view when switching from further down the page.
+      const top = bar.getBoundingClientRect().top + window.scrollY - 64;
+      if (window.scrollY > top) window.scrollTo({ top });
+    };
+    bar.addEventListener("click", (e) => {
+      const b = e.target.closest("[role=tab]");
+      if (!b) return;
+      if (location.hash.slice(1) !== b.dataset.target) history.pushState(null, "", `#${b.dataset.target}`);
+      show(b.dataset.target);
+    });
+    bar.addEventListener("keydown", (e) => {
+      const i = ids.indexOf(bar.querySelector("[aria-selected=true]").dataset.target);
+      const next = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: ids.length - 1 }[e.key];
+      if (next === undefined) return;
+      e.preventDefault();
+      const id = ids[(next + ids.length) % ids.length];
+      history.replaceState(null, "", `#${id}`);
+      show(id, true);
+    });
+    window.addEventListener("popstate", () => show(location.hash.slice(1)));
+    show(location.hash.slice(1));
+    // A link to an anchor on this page (e.g. #world-shows) should not jump past the tabs.
+    if (ids.includes(location.hash.slice(1))) window.scrollTo(0, 0);
+  }
+
   /* ---------- boot ---------- */
   renderChrome();
+  setupTabs();
   wireEmbeds();
   if (page === "podcasts") loadPodcasts().then(renderPodcasts);
   if (["home", "news", "articles", "world", "about"].includes(page)) {
